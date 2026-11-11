@@ -2273,6 +2273,7 @@
 		(uuid "381c37de-bb5a-45e6-ac99-05f33bace159")
 		(property "Reference" "D?"
 			(at 236.855 46.99 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2283,6 +2284,7 @@
 		)
 		(property "Value" "D"
 			(at 236.855 49.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2637,6 +2639,7 @@
 		)
 		(property "Value" "D"
 			(at 236.855 45.085 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
