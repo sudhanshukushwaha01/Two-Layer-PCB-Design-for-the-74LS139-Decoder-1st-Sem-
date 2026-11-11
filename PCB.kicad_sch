@@ -2087,6 +2087,16 @@
 	)
 	(wire
 		(pts
+			(xy 112.395 24.13) (xy 202.565 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e7333a0-591d-46ac-afeb-5846f2befe73")
+	)
+	(wire
+		(pts
 			(xy 260.35 82.55) (xy 260.35 83.82)
 		)
 		(stroke
@@ -2207,17 +2217,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 26.67) (xy 158.75 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e0a7b5c-0a60-4242-ae00-43c94f9f58ff")
-	)
-	(wire
-		(pts
-			(xy 153.035 24.13) (xy 202.565 24.13)
+			(xy 104.14 27.94) (xy 112.395 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2254,6 +2254,16 @@
 			(type default)
 		)
 		(uuid "844daac0-ae03-4ded-9bd3-87d7d9d3bcf3")
+	)
+	(wire
+		(pts
+			(xy 112.395 27.94) (xy 112.395 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86a36c53-c95e-4161-b5db-973e42b2b072")
 	)
 	(wire
 		(pts
@@ -2547,7 +2557,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.035 26.67) (xy 158.75 26.67)
+			(xy 104.14 30.48) (xy 158.75 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3172,7 +3182,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 147.955 24.13 0)
+		(at 99.06 27.94 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3184,7 +3194,7 @@
 		(fields_autoplaced yes)
 		(uuid "449d6f48-66b1-41ec-a6e7-47ff3e281154")
 		(property "Reference" "J1"
-			(at 147.955 17.78 0)
+			(at 99.06 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3195,7 +3205,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 147.955 20.32 0)
+			(at 99.06 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3206,7 +3216,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.955 24.13 0)
+			(at 99.06 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3217,7 +3227,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.955 24.13 0)
+			(at 99.06 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3228,7 +3238,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 147.955 24.13 0)
+			(at 99.06 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
