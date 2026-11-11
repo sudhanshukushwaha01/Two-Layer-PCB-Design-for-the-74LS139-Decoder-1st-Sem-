@@ -1279,6 +1279,7 @@
 		(uuid "dfbccb22-ee32-4c32-ad2c-2b8fc053118c")
 		(property "Reference" "U?"
 			(at 213.995 52.705 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
