@@ -7,6 +7,7 @@
 	(title_block
 		(title "Design a two-layer PCB for testing the 74139 dual two-to-four decoder IC.")
 		(date "05/11/2026")
+		(rev "V1")
 	)
 	(lib_symbols
 		(symbol "74xx:74LS139"
