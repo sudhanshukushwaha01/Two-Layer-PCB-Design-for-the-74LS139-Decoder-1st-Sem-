@@ -5,6 +5,7 @@
 	(uuid "06f02dea-bf12-43de-8ffc-03728ea05a55")
 	(paper "A4")
 	(title_block
+		(title "Design a two-layer PCB for testing the 74139 dual two-to-four decoder IC.")
 		(date "05/11/2026")
 	)
 	(lib_symbols
