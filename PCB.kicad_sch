@@ -473,10 +473,6 @@
 		)
 		(uuid "c734342b-834e-44b1-b594-bf55ca6c6d2b")
 	)
-	(no_connect
-		(at 116.205 68.58)
-		(uuid "73ba6ae7-e517-4754-b7ba-52dffc59e02c")
-	)
 	(symbol
 		(lib_id "74xx:74LS139")
 		(at 128.905 63.5 0)
