@@ -1110,16 +1110,6 @@
 		)
 		(uuid "74a25349-1f68-4256-abcd-16ea0b2636ca")
 	)
-	(text "IC"
-		(exclude_from_sim no)
-		(at 128.905 75.565 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "071196d8-df4d-4576-86a5-394b5a67d74b")
-	)
 	(text ""
 		(exclude_from_sim no)
 		(at 116.84 81.28 0)
@@ -1235,6 +1225,26 @@
 			(type default)
 		)
 		(uuid "dce10306-ce03-47be-ae94-633cf2437487")
+	)
+	(label "B"
+		(at 167.64 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88c693da-e104-4310-92f3-8833441ecd43")
+	)
+	(label "A"
+		(at 127.635 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9423c024-0b43-4726-b438-015b3d187adb")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
