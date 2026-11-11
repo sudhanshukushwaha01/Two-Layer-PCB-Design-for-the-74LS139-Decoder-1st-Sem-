@@ -1406,7 +1406,7 @@
 		(uuid "fdc25b19-d7d8-49bc-b5ae-b70106b96e0d")
 	)
 	(label "J1"
-		(at 147.32 21.59 0)
+		(at 147.32 18.415 0)
 		(effects
 			(font
 				(size 1.27 1.27)
