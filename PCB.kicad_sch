@@ -440,6 +440,10 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 116.205 68.58)
+		(uuid "73ba6ae7-e517-4754-b7ba-52dffc59e02c")
+	)
 	(wire
 		(pts
 			(xy 146.05 64.135) (xy 149.86 64.135)
