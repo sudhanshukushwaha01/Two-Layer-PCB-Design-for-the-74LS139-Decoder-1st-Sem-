@@ -872,11 +872,11 @@
 		)
 	)
 	(rectangle
-		(start 114.935 53.34)
-		(end 153.035 78.74)
+		(start 114.935 43.18)
+		(end 189.23 78.74)
 		(stroke
 			(width 0)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
