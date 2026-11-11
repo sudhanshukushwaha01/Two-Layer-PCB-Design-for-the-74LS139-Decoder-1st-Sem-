@@ -4461,6 +4461,7 @@
 		(uuid "e0b567be-4f18-42fd-84c9-c58f44496ecb")
 		(property "Reference" "C?"
 			(at 176.53 26.6699 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
