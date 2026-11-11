@@ -1907,6 +1907,16 @@
 	)
 	(wire
 		(pts
+			(xy 221.615 80.01) (xy 225.425 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96d5a4fa-3b4c-4d1c-b788-01da06741b41")
+	)
+	(wire
+		(pts
 			(xy 109.855 63.5) (xy 109.855 67.31)
 		)
 		(stroke
@@ -2354,6 +2364,109 @@
 			(justify left bottom)
 		)
 		(uuid "c3ec58a4-9f72-4eb2-b17f-11ecd9c9eaba")
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 229.235 80.01 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "040f52d5-8d26-4182-8bf5-3c38fe7a0b2b")
+		(property "Reference" "D?"
+			(at 229.235 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 229.235 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.235 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.235 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 229.235 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 229.235 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 229.235 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b76c988-b391-4c57-b32d-d5d88ceca178")
+		)
+		(pin "2"
+			(uuid "6eb94a3e-d5af-425d-b225-c527d0681494")
+		)
+		(instances
+			(project "PCB"
+				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
+					(reference "D?")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
