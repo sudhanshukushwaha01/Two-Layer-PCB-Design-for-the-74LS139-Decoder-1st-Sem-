@@ -1534,6 +1534,12 @@
 		(uuid "74f42bca-1921-46bf-8205-1194ad4f37dd")
 	)
 	(junction
+		(at 210.185 83.185)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "961e2ed7-802f-4ff6-a890-60e5cea1f855")
+	)
+	(junction
 		(at 202.565 38.735)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1670,6 +1676,16 @@
 			(type default)
 		)
 		(uuid "363fb2b2-d98a-4edc-9c61-422ea77b3bee")
+	)
+	(wire
+		(pts
+			(xy 210.185 83.185) (xy 210.185 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37f5e3d7-81a1-4d0a-a499-a56a35f1f927")
 	)
 	(wire
 		(pts
@@ -1903,7 +1919,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.185 85.09) (xy 210.185 80.01)
+			(xy 210.185 85.09) (xy 210.185 83.185)
 		)
 		(stroke
 			(width 0)
@@ -2130,6 +2146,16 @@
 			(type default)
 		)
 		(uuid "d0d39f98-75af-4664-90d2-56db6b92bd5f")
+	)
+	(wire
+		(pts
+			(xy 210.185 83.185) (xy 214.63 83.185)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9d4edab-0d76-4de8-a330-a1405219e5db")
 	)
 	(wire
 		(pts
@@ -3618,6 +3644,87 @@
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 83.185 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a954fdf-6366-4c9a-a13c-a4c81dea8d6a")
+		(property "Reference" "R?"
+			(at 218.44 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 218.44 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 84.963 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 218.44 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a15e0a93-fabc-4a63-acef-cc32c11b9b81")
+		)
+		(pin "1"
+			(uuid "1c3f3d84-9818-40b7-8241-75e3fc6d3026")
+		)
+		(instances
+			(project "PCB"
+				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
+					(reference "R?")
 					(unit 1)
 				)
 			)
