@@ -1533,6 +1533,7 @@
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 196.215 35.56 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1540,10 +1541,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3dcae415-a8c1-4dde-9268-470aa5402c72")
 		(property "Reference" "J"
-			(at 199.39 35.5599 0)
+			(at 193.04 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1554,7 +1554,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 199.39 38.0999 0)
+			(at 193.04 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
