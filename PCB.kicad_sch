@@ -460,6 +460,16 @@
 		)
 		(uuid "e1f5cf4e-51b1-4274-852d-aeceb2ca3ff1")
 	)
+	(label "LED"
+		(at 147.955 64.135 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a413686-bc19-4cb4-b1cb-232e5b189f7d")
+	)
 	(symbol
 		(lib_id "74xx:74LS139")
 		(at 128.27 72.39 0)
