@@ -2557,6 +2557,7 @@
 		)
 		(property "Value" "D"
 			(at 227.965 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
