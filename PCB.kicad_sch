@@ -1869,6 +1869,16 @@
 	)
 	(wire
 		(pts
+			(xy 230.505 92.075) (xy 233.68 92.075)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64f0487a-f918-4390-960c-fb8f42e90fd0")
+	)
+	(wire
+		(pts
 			(xy 189.865 67.31) (xy 189.865 78.105)
 		)
 		(stroke
@@ -3825,6 +3835,7 @@
 		(uuid "683e97c8-4491-4e48-a27b-9c396f85b031")
 		(property "Reference" "R?"
 			(at 226.695 86.36 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3835,6 +3846,7 @@
 		)
 		(property "Value" "R"
 			(at 226.695 88.9 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
