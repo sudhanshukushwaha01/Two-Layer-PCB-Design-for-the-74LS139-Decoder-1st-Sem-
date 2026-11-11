@@ -2326,6 +2326,7 @@
 		(uuid "4d2217b4-98f2-4f87-bd1e-54e67ac93a56")
 		(property "Reference" "D?"
 			(at 236.855 42.545 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
