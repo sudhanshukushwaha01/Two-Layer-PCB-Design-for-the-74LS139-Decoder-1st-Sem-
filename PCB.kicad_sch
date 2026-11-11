@@ -1220,6 +1220,16 @@
 		)
 		(uuid "9423c024-0b43-4726-b438-015b3d187adb")
 	)
+	(label "A"
+		(at 97.79 60.325 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3ec58a4-9f72-4eb2-b17f-11ecd9c9eaba")
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 92.71 63.5 0)
