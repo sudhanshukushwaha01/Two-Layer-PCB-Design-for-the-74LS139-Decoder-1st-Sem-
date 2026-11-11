@@ -11,9 +11,6 @@
 	)
 	(lib_symbols
 		(symbol "74LS139_1"
-			(pin_numbers
-				(hide yes)
-			)
 			(pin_names
 				(offset 1.016)
 			)
