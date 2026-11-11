@@ -3657,7 +3657,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "60586959-4a71-452c-8ad6-76aae94a96b6")
 		(property "Reference" "C?"
 			(at 127 33.6549 0)
@@ -3672,7 +3671,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 127 36.1949 0)
+			(at 127 34.925 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
