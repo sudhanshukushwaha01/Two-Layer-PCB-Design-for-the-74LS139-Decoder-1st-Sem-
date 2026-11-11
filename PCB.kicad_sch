@@ -2433,6 +2433,16 @@
 		)
 		(uuid "3dff9eca-5243-49c0-8c1f-f39ca49d99e3")
 	)
+	(label "J1"
+		(at 147.32 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40e9cf34-d0ad-4582-a92a-d960a9d3c638")
+	)
 	(label "A0"
 		(at 97.79 66.04 0)
 		(effects
