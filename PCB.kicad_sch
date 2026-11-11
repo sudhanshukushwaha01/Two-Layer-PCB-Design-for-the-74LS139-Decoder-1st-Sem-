@@ -1659,6 +1659,16 @@
 	)
 	(wire
 		(pts
+			(xy 112.395 100.33) (xy 217.17 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "328cefc0-93bc-4e98-9b4a-71d05cdc756e")
+	)
+	(wire
+		(pts
 			(xy 262.89 48.26) (xy 265.43 48.26)
 		)
 		(stroke
@@ -2346,16 +2356,6 @@
 			(type default)
 		)
 		(uuid "fdc25b19-d7d8-49bc-b5ae-b70106b96e0d")
-	)
-	(wire
-		(pts
-			(xy 112.395 100.33) (xy 260.35 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff74648e-5709-4f5f-afa0-46e2482f11f8")
 	)
 	(label "J1"
 		(at 147.32 18.415 0)
