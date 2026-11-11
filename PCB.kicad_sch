@@ -1956,7 +1956,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b516741c-6ef7-4b98-9b66-b4d2bffa50b8")
-		(property "Reference" "J?"
+		(property "Reference" "J3"
 			(at 90.17 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2023,7 +2023,7 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "J?")
+					(reference "J3")
 					(unit 1)
 				)
 			)
