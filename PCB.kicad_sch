@@ -1307,7 +1307,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Nidec_CAS-120A1")
-		(at 162.56 60.96 0)
+		(at 160.655 50.165 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1318,7 +1318,7 @@
 		(fields_autoplaced yes)
 		(uuid "1e9f15e4-e408-4e6f-9d09-d67d62fa3736")
 		(property "Reference" "SW1"
-			(at 162.56 52.07 0)
+			(at 160.655 41.275 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1329,7 +1329,7 @@
 			)
 		)
 		(property "Value" "SW_Nidec_CAS-120A1"
-			(at 162.56 54.61 0)
+			(at 160.655 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1340,7 +1340,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
-			(at 162.56 71.12 0)
+			(at 160.655 60.325 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1351,7 +1351,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.nidec-components.com/e/catalog/switch/cas.pdf"
-			(at 162.56 68.58 0)
+			(at 160.655 57.785 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1362,7 +1362,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 162.56 60.96 0)
+			(at 160.655 50.165 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1673,7 +1673,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS139")
-		(at 175.895 69.85 0)
+		(at 173.99 65.405 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1684,7 +1684,8 @@
 		(fields_autoplaced yes)
 		(uuid "8173739d-2830-41e4-a0a5-b697799fbaad")
 		(property "Reference" "U?"
-			(at 175.895 59.69 0)
+			(at 173.99 55.245 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1694,7 +1695,7 @@
 			)
 		)
 		(property "Value" "74LS139"
-			(at 175.895 62.23 0)
+			(at 173.99 57.785 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1704,7 +1705,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.895 69.85 0)
+			(at 173.99 65.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1715,7 +1716,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74ls139a.pdf"
-			(at 175.895 69.85 0)
+			(at 173.99 65.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1726,7 +1727,7 @@
 			)
 		)
 		(property "Description" "Dual Decoder 1 of 4, Active low outputs"
-			(at 175.895 69.85 0)
+			(at 173.99 65.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
