@@ -616,36 +616,6 @@
 		(at 116.205 68.58)
 		(uuid "73ba6ae7-e517-4754-b7ba-52dffc59e02c")
 	)
-	(wire
-		(pts
-			(xy 146.05 64.135) (xy 149.86 64.135)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dbf7caf-1469-4d6a-ad48-ab9f891148fc")
-	)
-	(wire
-		(pts
-			(xy 141.605 60.96) (xy 146.05 64.135)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1f5cf4e-51b1-4274-852d-aeceb2ca3ff1")
-	)
-	(label "LED"
-		(at 147.32 64.135 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6a413686-bc19-4cb4-b1cb-232e5b189f7d")
-	)
 	(symbol
 		(lib_id "power:VCC")
 		(at 128.27 58.42 0)
