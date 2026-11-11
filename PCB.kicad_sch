@@ -1267,7 +1267,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS139")
-		(at 193.04 80.01 0)
+		(at 213.995 62.865 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1278,7 +1278,7 @@
 		(fields_autoplaced yes)
 		(uuid "dfbccb22-ee32-4c32-ad2c-2b8fc053118c")
 		(property "Reference" "U?"
-			(at 193.04 69.85 0)
+			(at 213.995 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1288,7 +1288,7 @@
 			)
 		)
 		(property "Value" "74LS139"
-			(at 193.04 72.39 0)
+			(at 213.995 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1298,7 +1298,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 80.01 0)
+			(at 213.995 62.865 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1309,7 +1309,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74ls139a.pdf"
-			(at 193.04 80.01 0)
+			(at 213.995 62.865 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1320,7 +1320,7 @@
 			)
 		)
 		(property "Description" "Dual Decoder 1 of 4, Active low outputs"
-			(at 193.04 80.01 0)
+			(at 213.995 62.865 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
