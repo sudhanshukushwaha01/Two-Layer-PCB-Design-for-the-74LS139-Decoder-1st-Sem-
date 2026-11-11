@@ -1309,6 +1309,7 @@
 		(uuid "1e9f15e4-e408-4e6f-9d09-d67d62fa3736")
 		(property "Reference" "SW1"
 			(at 160.655 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1319,6 +1320,7 @@
 		)
 		(property "Value" "SW_Nidec_CAS-120A1"
 			(at 160.655 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1605,6 +1607,7 @@
 		)
 		(property "Value" "PWR_FLAG"
 			(at 149.86 50.8 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
