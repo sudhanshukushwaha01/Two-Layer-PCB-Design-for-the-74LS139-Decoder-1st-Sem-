@@ -2089,6 +2089,12 @@
 		(uuid "4be9d86b-a8f4-4cbe-b67c-275bec5e5bc0")
 	)
 	(junction
+		(at 255.27 92.075)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60fbe329-e3f5-407c-9a40-cbfa64b802b4")
+	)
+	(junction
 		(at 233.045 48.895)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2131,6 +2137,12 @@
 		(uuid "ac4c958a-2928-49d5-8940-cb7488ebcd0d")
 	)
 	(junction
+		(at 255.27 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd943a4c-cfdb-44ef-8b64-d511bb19d29d")
+	)
+	(junction
 		(at 255.27 52.705)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2138,7 +2150,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 64.77) (xy 255.27 103.505)
+			(xy 255.27 64.77) (xy 255.27 92.075)
 		)
 		(stroke
 			(width 0)
@@ -2348,6 +2360,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 92.075) (xy 255.27 92.075)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4accd951-4a0c-4198-8241-005c51feca52")
+	)
+	(wire
+		(pts
 			(xy 215.9 59.055) (xy 215.9 58.42)
 		)
 		(stroke
@@ -2538,6 +2560,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.315 100.33) (xy 255.27 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95ac0768-cedf-45d5-b715-88c5ade01170")
+	)
+	(wire
+		(pts
 			(xy 109.855 63.5) (xy 109.855 67.31)
 		)
 		(stroke
@@ -2565,6 +2597,16 @@
 			(type default)
 		)
 		(uuid "9bb26c1c-4da6-44cc-a8be-7a3305327c13")
+	)
+	(wire
+		(pts
+			(xy 255.27 92.075) (xy 255.27 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c084bd5-93d7-49d7-b2f9-fbf64d14b792")
 	)
 	(wire
 		(pts
@@ -2625,6 +2667,16 @@
 			(type default)
 		)
 		(uuid "bebcc484-4951-4a75-8048-9066f7f43094")
+	)
+	(wire
+		(pts
+			(xy 255.27 100.33) (xy 255.27 103.505)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0466f13-ffeb-4bcc-8d29-c70805dab4d3")
 	)
 	(wire
 		(pts
@@ -2725,6 +2777,16 @@
 			(type default)
 		)
 		(uuid "e35b9294-939f-4f6e-95de-2c81e1dfb8db")
+	)
+	(wire
+		(pts
+			(xy 216.535 92.075) (xy 226.06 92.075)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e50aa3b4-06a4-4ab7-92b2-b1ad755d1b36")
 	)
 	(wire
 		(pts
