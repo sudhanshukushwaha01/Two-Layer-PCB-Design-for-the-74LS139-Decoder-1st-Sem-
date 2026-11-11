@@ -2726,7 +2726,7 @@
 		(uuid "bac57b52-5580-48e9-b750-edb7c184b16e")
 	)
 	(label "Power In"
-		(at 144.78 21.59 0)
+		(at 95.885 24.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
