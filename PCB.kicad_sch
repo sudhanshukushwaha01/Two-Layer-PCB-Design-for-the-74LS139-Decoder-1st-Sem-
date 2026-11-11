@@ -1356,26 +1356,6 @@
 		)
 		(uuid "7907b5c9-f2dd-4ecd-8cb6-a8d89f502587")
 	)
-	(label "B"
-		(at 167.64 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "88c693da-e104-4310-92f3-8833441ecd43")
-	)
-	(label "A"
-		(at 127.635 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9423c024-0b43-4726-b438-015b3d187adb")
-	)
 	(label "G1"
 		(at 97.79 60.325 0)
 		(effects
