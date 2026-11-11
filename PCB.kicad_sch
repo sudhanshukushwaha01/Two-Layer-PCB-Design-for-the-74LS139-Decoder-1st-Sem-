@@ -2414,7 +2414,7 @@
 		(uuid "fdc25b19-d7d8-49bc-b5ae-b70106b96e0d")
 	)
 	(label "G2"
-		(at 102.87 77.47 0)
+		(at 98.425 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
