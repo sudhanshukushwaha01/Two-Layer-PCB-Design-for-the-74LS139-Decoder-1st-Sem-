@@ -510,7 +510,7 @@
 		(uuid "e1f5cf4e-51b1-4274-852d-aeceb2ca3ff1")
 	)
 	(label "LED"
-		(at 147.955 64.135 0)
+		(at 147.32 64.135 0)
 		(effects
 			(font
 				(size 1.27 1.27)
