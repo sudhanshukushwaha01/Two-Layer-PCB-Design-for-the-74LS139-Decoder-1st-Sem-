@@ -2844,6 +2844,7 @@
 		(uuid "19affb39-b7cf-4707-a99a-d049424390c4")
 		(property "Reference" "D?"
 			(at 232.7275 77.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2854,6 +2855,7 @@
 		)
 		(property "Value" "LED"
 			(at 232.7275 80.01 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4037,6 +4039,7 @@
 		(uuid "9518c2e9-67ec-4c30-a2c3-1cab5c26bafc")
 		(property "Reference" "D?"
 			(at 239.0775 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
