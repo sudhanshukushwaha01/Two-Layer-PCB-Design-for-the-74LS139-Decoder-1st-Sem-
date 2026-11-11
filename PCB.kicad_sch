@@ -573,6 +573,7 @@
 		(uuid "80c3c296-3e05-4270-bad5-923e7f455d15")
 		(property "Reference" "U?"
 			(at 149.86 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -695,6 +696,7 @@
 		(uuid "906c0ea0-750f-4bf6-9a8e-00fecb3737a6")
 		(property "Reference" "U?"
 			(at 149.86 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
