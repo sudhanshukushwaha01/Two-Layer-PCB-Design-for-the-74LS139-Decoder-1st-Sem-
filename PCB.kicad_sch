@@ -584,6 +584,7 @@
 		)
 		(property "Value" "74LS139"
 			(at 149.86 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -707,6 +708,7 @@
 		)
 		(property "Value" "74LS139"
 			(at 149.86 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
