@@ -2071,6 +2071,12 @@
 		(uuid "0d73427d-b2a2-45c5-a12f-1e14d35fc217")
 	)
 	(junction
+		(at 255.27 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20c2dab2-90fc-46a7-a9d1-d478c23591e5")
+	)
+	(junction
 		(at 123.825 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2536,6 +2542,26 @@
 	)
 	(wire
 		(pts
+			(xy 234.315 80.01) (xy 255.27 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "852a3167-e37d-4030-be3c-4b8c5a12548c")
+	)
+	(wire
+		(pts
+			(xy 217.805 80.01) (xy 226.695 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c3f8e1c-6e1e-40c9-ab55-cf9823e2d674")
+	)
+	(wire
+		(pts
 			(xy 207.645 64.77) (xy 207.645 52.705)
 		)
 		(stroke
@@ -2666,6 +2692,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 80.01) (xy 255.27 92.075)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b573f359-dd6f-4710-94af-464bc5aeb908")
+	)
+	(wire
+		(pts
 			(xy 240.665 48.895) (xy 255.27 48.895)
 		)
 		(stroke
@@ -2716,7 +2752,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 64.77) (xy 255.27 92.075)
+			(xy 255.27 64.77) (xy 255.27 80.01)
 		)
 		(stroke
 			(width 0)
@@ -4822,7 +4858,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 229.235 78.105 0)
+		(at 230.505 80.01 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4834,7 +4870,7 @@
 		(fields_autoplaced yes)
 		(uuid "cfb60e8d-4709-4164-bc21-c14d479e3ba3")
 		(property "Reference" "D?"
-			(at 230.8225 72.39 0)
+			(at 232.0925 74.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4845,7 +4881,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 230.8225 74.93 0)
+			(at 232.0925 76.835 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4856,7 +4892,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.235 78.105 0)
+			(at 230.505 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4867,7 +4903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.235 78.105 0)
+			(at 230.505 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4878,7 +4914,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 229.235 78.105 0)
+			(at 230.505 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4889,7 +4925,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 229.235 78.105 0)
+			(at 230.505 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
