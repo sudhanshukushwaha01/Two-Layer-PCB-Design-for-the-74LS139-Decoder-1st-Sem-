@@ -4239,10 +4239,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7fe4c45f-c275-47a8-8722-6d5fe92197d7")
 		(property "Reference" "D?"
 			(at 280.3525 39.37 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4252,7 +4252,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 280.3525 41.91 0)
+			(at 278.765 42.545 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
