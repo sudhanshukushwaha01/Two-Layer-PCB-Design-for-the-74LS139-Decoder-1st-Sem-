@@ -1218,6 +1218,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.035 24.13) (xy 202.565 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad24ce5-11dd-4f51-995c-f80a947aaebe")
+	)
+	(wire
+		(pts
 			(xy 212.09 64.77) (xy 212.09 65.405)
 		)
 		(stroke
@@ -1225,6 +1235,16 @@
 			(type default)
 		)
 		(uuid "7b5a01cb-2f0f-4173-b6fb-17a7ebc872d8")
+	)
+	(wire
+		(pts
+			(xy 181.61 59.69) (xy 202.565 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "960c4c33-f457-4ae7-838f-3701687d784c")
 	)
 	(wire
 		(pts
@@ -1335,6 +1355,16 @@
 			(type default)
 		)
 		(uuid "f11f4c3c-768c-43b3-a328-59ab40b2ee68")
+	)
+	(wire
+		(pts
+			(xy 202.565 59.69) (xy 202.565 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f51bfc4a-4b78-4cc8-a0f5-b8806e4e3fde")
 	)
 	(wire
 		(pts
@@ -1572,7 +1602,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 196.215 35.56 0)
+		(at 269.875 55.245 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1583,7 +1613,7 @@
 		(dnp no)
 		(uuid "3dcae415-a8c1-4dde-9268-470aa5402c72")
 		(property "Reference" "J"
-			(at 193.04 35.5599 0)
+			(at 266.7 55.2449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1594,7 +1624,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 193.04 38.0999 0)
+			(at 266.7 57.7849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1605,7 +1635,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.215 35.56 0)
+			(at 269.875 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1616,7 +1646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.215 35.56 0)
+			(at 269.875 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1627,7 +1657,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 196.215 35.56 0)
+			(at 269.875 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
