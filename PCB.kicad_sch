@@ -1720,7 +1720,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "449d6f48-66b1-41ec-a6e7-47ff3e281154")
-		(property "Reference" "J?"
+		(property "Reference" "J1"
 			(at 147.955 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -1784,7 +1784,7 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "J?")
+					(reference "J1")
 					(unit 1)
 				)
 			)
