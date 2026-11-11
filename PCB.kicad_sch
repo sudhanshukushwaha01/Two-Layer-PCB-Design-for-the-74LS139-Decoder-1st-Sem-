@@ -1523,6 +1523,7 @@
 	(symbol
 		(lib_id "74xx:74LS139")
 		(at 128.905 63.5 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1530,10 +1531,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5f0a8c7d-3c06-4ae2-a358-fe9b73d8b3e0")
 		(property "Reference" "U1"
-			(at 128.905 53.34 0)
+			(at 128.905 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1544,7 +1544,7 @@
 			)
 		)
 		(property "Value" "74LS139"
-			(at 128.905 55.88 0)
+			(at 128.905 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
