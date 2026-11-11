@@ -1537,6 +1537,16 @@
 	)
 	(wire
 		(pts
+			(xy 221.615 73.66) (xy 221.615 74.295)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c21cbc5-e7a3-4a68-a73b-d33bdbc1cd54")
+	)
+	(wire
+		(pts
 			(xy 181.61 64.77) (xy 219.71 64.77)
 		)
 		(stroke
@@ -3769,6 +3779,7 @@
 		)
 		(property "Value" "R"
 			(at 212.09 71.12 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
