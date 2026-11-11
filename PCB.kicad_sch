@@ -5075,7 +5075,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 278.765 25.4 0)
+			(at 278.13 34.925 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
