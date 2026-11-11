@@ -4394,6 +4394,7 @@
 		(uuid "cfb60e8d-4709-4164-bc21-c14d479e3ba3")
 		(property "Reference" "D?"
 			(at 229.5525 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
