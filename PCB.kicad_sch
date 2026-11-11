@@ -440,6 +440,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(wire
+		(pts
+			(xy 146.05 64.135) (xy 149.86 64.135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dbf7caf-1469-4d6a-ad48-ab9f891148fc")
+	)
+	(wire
+		(pts
+			(xy 140.97 69.85) (xy 146.05 64.135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1f5cf4e-51b1-4274-852d-aeceb2ca3ff1")
+	)
 	(symbol
 		(lib_id "74xx:74LS139")
 		(at 128.27 72.39 0)
