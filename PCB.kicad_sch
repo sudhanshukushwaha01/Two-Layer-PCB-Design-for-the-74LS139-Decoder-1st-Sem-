@@ -2484,7 +2484,7 @@
 		(uuid "7907b5c9-f2dd-4ecd-8cb6-a8d89f502587")
 	)
 	(label "+5V"
-		(at 160.655 22.225 0)
+		(at 163.83 23.495 0)
 		(effects
 			(font
 				(size 1.27 1.27)
