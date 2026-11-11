@@ -1192,7 +1192,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 102.87 55.88 0)
+		(at 92.71 63.5 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1203,7 +1203,7 @@
 		(dnp no)
 		(uuid "0829ab50-6d06-4ae2-adfd-c82dfdad4717")
 		(property "Reference" "J"
-			(at 99.695 54.6099 0)
+			(at 89.535 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1214,7 +1214,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 99.695 57.1499 0)
+			(at 89.535 64.7699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1226,7 +1226,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 55.88 0)
+			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1237,7 +1237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 55.88 0)
+			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1248,7 +1248,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 102.87 55.88 0)
+			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
