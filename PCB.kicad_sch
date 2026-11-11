@@ -1309,6 +1309,16 @@
 	)
 	(wire
 		(pts
+			(xy 230.505 48.26) (xy 230.505 48.895)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b9d7cb9-c692-45f1-bb69-28e8c807103b")
+	)
+	(wire
+		(pts
 			(xy 158.75 26.67) (xy 158.75 30.48)
 		)
 		(stroke
@@ -1466,6 +1476,16 @@
 			(type default)
 		)
 		(uuid "a960afc9-c1d4-44af-be13-7b45380be6cc")
+	)
+	(wire
+		(pts
+			(xy 225.425 48.895) (xy 230.505 48.895)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abb3cbc4-361c-4325-8de8-9e43cb76b03b")
 	)
 	(wire
 		(pts
@@ -2047,6 +2067,7 @@
 		(uuid "5aefc1dc-fb3a-44d5-8cf1-9b94e20a09e7")
 		(property "Reference" "R?"
 			(at 221.615 43.18 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
