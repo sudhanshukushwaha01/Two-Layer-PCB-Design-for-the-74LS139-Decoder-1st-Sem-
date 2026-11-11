@@ -966,7 +966,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0829ab50-6d06-4ae2-adfd-c82dfdad4717")
-		(property "Reference" "J?"
+		(property "Reference" "J1"
 			(at 179.07 88.2649 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1033,7 +1033,7 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "J?")
+					(reference "J1")
 					(unit 1)
 				)
 			)
