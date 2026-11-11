@@ -3260,6 +3260,7 @@
 		(uuid "e69b6801-527e-4b69-b410-e0c40365419a")
 		(property "Reference" "R?"
 			(at 223.52 58.42 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3270,6 +3271,7 @@
 		)
 		(property "Value" "R"
 			(at 223.52 60.96 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3428,6 +3430,7 @@
 		)
 		(property "Value" "R"
 			(at 223.52 54.61 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
