@@ -449,6 +449,7 @@
 		(uuid "5f0a8c7d-3c06-4ae2-a358-fe9b73d8b3e0")
 		(property "Reference" "U?"
 			(at 128.27 62.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
