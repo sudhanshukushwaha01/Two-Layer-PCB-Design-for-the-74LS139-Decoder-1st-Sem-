@@ -2239,8 +2239,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c0395cf-3810-469d-9c5c-24e80c60c1de")
-		(property "Reference" "J?"
-			(at 274.32 83.8199 0)
+		(property "Reference" "J5"
+			(at 274.32 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2310,7 +2310,7 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "J?")
+					(reference "J5")
 					(unit 1)
 				)
 			)
