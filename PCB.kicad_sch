@@ -2794,7 +2794,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 231.14 83.185 0)
+		(at 230.505 89.535 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2806,7 +2806,7 @@
 		(fields_autoplaced yes)
 		(uuid "19affb39-b7cf-4707-a99a-d049424390c4")
 		(property "Reference" "D?"
-			(at 232.7275 77.47 0)
+			(at 232.0925 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2817,7 +2817,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 232.7275 80.01 0)
+			(at 232.0925 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2828,7 +2828,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 83.185 0)
+			(at 230.505 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2839,7 +2839,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 83.185 0)
+			(at 230.505 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2850,7 +2850,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 231.14 83.185 0)
+			(at 230.505 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2861,7 +2861,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 231.14 83.185 0)
+			(at 230.505 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
