@@ -1260,6 +1260,16 @@
 		)
 		(uuid "fdc25b19-d7d8-49bc-b5ae-b70106b96e0d")
 	)
+	(label "U1B"
+		(at 168.91 55.245 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3dff9eca-5243-49c0-8c1f-f39ca49d99e3")
+	)
 	(label "A0"
 		(at 97.79 66.04 0)
 		(effects
