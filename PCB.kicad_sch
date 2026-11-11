@@ -440,6 +440,30 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 114.935 53.34)
+		(end 139.7 77.47)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "36c22504-95ff-4dd5-b50e-ef7518371fca")
+	)
+	(rectangle
+		(start 139.7 76.835)
+		(end 142.24 77.47)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "862e5966-37ba-4dd3-81a2-c3c4ef23bdcb")
+	)
 	(text "IC"
 		(exclude_from_sim no)
 		(at 128.905 75.565 0)
