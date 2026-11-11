@@ -1768,16 +1768,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.865 64.135) (xy 189.865 78.105)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6829dcb2-1f22-4596-9123-15a0a33f8c90")
-	)
-	(wire
-		(pts
 			(xy 104.775 59.69) (xy 116.205 59.69)
 		)
 		(stroke
@@ -2245,16 +2235,6 @@
 			(justify left bottom)
 		)
 		(uuid "3878d7dc-53ed-4293-a027-67ee92ddc923")
-	)
-	(label "U1B"
-		(at 168.91 55.245 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3dff9eca-5243-49c0-8c1f-f39ca49d99e3")
 	)
 	(label "J1"
 		(at 147.32 19.05 0)
