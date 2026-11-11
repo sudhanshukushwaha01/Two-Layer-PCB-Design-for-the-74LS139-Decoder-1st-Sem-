@@ -2558,6 +2558,7 @@
 		(uuid "48404684-c48f-4439-9a83-6ac93fa6c98a")
 		(property "Reference" "R?"
 			(at 222.885 46.99 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2568,6 +2569,7 @@
 		)
 		(property "Value" "R"
 			(at 222.885 49.53 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2753,6 +2755,7 @@
 		)
 		(property "Value" "R"
 			(at 221.615 45.72 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3420,6 +3423,7 @@
 		(uuid "e88cd953-e874-4d18-bb5f-389f277942e6")
 		(property "Reference" "R?"
 			(at 223.52 52.07 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
