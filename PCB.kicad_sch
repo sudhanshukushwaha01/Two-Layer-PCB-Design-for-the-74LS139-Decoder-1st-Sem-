@@ -1710,6 +1710,7 @@
 		)
 		(property "Value" "Conn_01x04"
 			(at 266.7 57.7849 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
