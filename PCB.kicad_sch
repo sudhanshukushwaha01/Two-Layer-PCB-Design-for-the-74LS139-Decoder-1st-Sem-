@@ -475,6 +475,26 @@
 		)
 		(uuid "071196d8-df4d-4576-86a5-394b5a67d74b")
 	)
+	(text_box "https://www.youtube.com/watch?v=iqIRjMkHVjY&list=PLn6004q9oeqGl91KifK6xHGuqvXGb374G&index=4&t=1s"
+		(exclude_from_sim no)
+		(at 133.985 76.2 0)
+		(size 17.145 3.9483)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4487dbfa-749b-4d33-b99e-8bac434f3b17")
+	)
 	(no_connect
 		(at 116.205 68.58)
 		(uuid "73ba6ae7-e517-4754-b7ba-52dffc59e02c")
