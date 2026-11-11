@@ -2752,16 +2752,6 @@
 		)
 		(uuid "fe4743ef-a8b1-475e-a8c3-3e53f99318a4")
 	)
-	(label "G2"
-		(at 98.425 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1cc2f40c-dea8-44ca-b4f4-eb46f9e2d21d")
-	)
 	(label "B0"
 		(at 98.425 87.63 0)
 		(effects
@@ -2771,16 +2761,6 @@
 			(justify left bottom)
 		)
 		(uuid "325e6f32-9462-4c00-934a-42e2a4bdf636")
-	)
-	(label "B1"
-		(at 99.695 81.915 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3878d7dc-53ed-4293-a027-67ee92ddc923")
 	)
 	(label "J1"
 		(at 98.425 21.59 0)
