@@ -1010,18 +1010,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 114.935 43.18)
-		(end 189.23 78.74)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "36c22504-95ff-4dd5-b50e-ef7518371fca")
-	)
 	(arc
 		(start 146.685 74.295)
 		(mid 146.685 74.295)
