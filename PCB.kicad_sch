@@ -440,6 +440,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "IC"
+		(exclude_from_sim no)
+		(at 128.905 75.565 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "071196d8-df4d-4576-86a5-394b5a67d74b")
+	)
 	(no_connect
 		(at 116.205 68.58)
 		(uuid "73ba6ae7-e517-4754-b7ba-52dffc59e02c")
