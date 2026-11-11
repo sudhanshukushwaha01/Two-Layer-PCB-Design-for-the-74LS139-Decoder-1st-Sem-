@@ -845,16 +845,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(wire
-		(pts
-			(xy 127 54.61) (xy 127 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d95ec04-b515-452d-99df-059802338513")
-	)
 	(symbol
 		(lib_id "Device:C")
 		(at 127 50.8 0)
