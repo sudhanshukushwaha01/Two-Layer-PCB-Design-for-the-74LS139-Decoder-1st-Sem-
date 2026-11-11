@@ -2328,16 +2328,6 @@
 	)
 	(wire
 		(pts
-			(xy 230.505 92.075) (xy 233.68 92.075)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64f0487a-f918-4390-960c-fb8f42e90fd0")
-	)
-	(wire
-		(pts
 			(xy 255.27 52.705) (xy 255.27 53.34)
 		)
 		(stroke
@@ -3685,7 +3675,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 226.695 92.075 90)
+		(at 213.36 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3696,7 +3686,7 @@
 		(fields_autoplaced yes)
 		(uuid "683e97c8-4491-4e48-a27b-9c396f85b031")
 		(property "Reference" "R?"
-			(at 226.695 86.36 90)
+			(at 213.36 94.615 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3707,7 +3697,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 226.695 88.9 90)
+			(at 213.36 97.155 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3718,7 +3708,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.695 93.853 90)
+			(at 213.36 102.108 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3729,7 +3719,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.695 92.075 0)
+			(at 213.36 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3740,7 +3730,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 226.695 92.075 0)
+			(at 213.36 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
