@@ -1145,6 +1145,12 @@
 		(color 0 0 0 0)
 		(uuid "3648ec07-0548-4324-985d-f28441b56290")
 	)
+	(junction
+		(at 158.75 29.845)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d56f1be9-8c30-4b5a-93ab-489d2a021bce")
+	)
 	(wire
 		(pts
 			(xy 141.605 62.23) (xy 147.32 62.23)
@@ -1167,7 +1173,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 26.67) (xy 158.75 30.48)
+			(xy 158.75 26.67) (xy 158.75 29.845)
 		)
 		(stroke
 			(width 0)
@@ -1344,6 +1350,16 @@
 			(type default)
 		)
 		(uuid "c4e0148a-8987-4e8a-ad1b-655ed3e05a99")
+	)
+	(wire
+		(pts
+			(xy 158.75 29.845) (xy 158.75 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc319b95-a420-4a00-85b3-5b89e6621c10")
 	)
 	(wire
 		(pts
@@ -2168,6 +2184,84 @@
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 158.75 29.845 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bff1dda7-a34f-4ba0-bd03-5b2148cf0f4c")
+		(property "Reference" "#PWR01"
+			(at 158.75 36.195 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 158.75 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 29.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 29.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 158.75 29.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50e3abaf-77c1-4bc9-b02c-4431ba3db9e7")
+		)
+		(instances
+			(project "PCB"
+				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
