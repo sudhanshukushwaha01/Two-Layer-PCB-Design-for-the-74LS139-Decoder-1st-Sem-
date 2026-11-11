@@ -475,10 +475,20 @@
 		)
 		(uuid "071196d8-df4d-4576-86a5-394b5a67d74b")
 	)
-	(text_box "https://www.youtube.com/watch?v=iqIRjMkHVjY&list=PLn6004q9oeqGl91KifK6xHGuqvXGb374G&index=4&t=1s"
+	(text ""
 		(exclude_from_sim no)
-		(at 133.985 76.2 0)
-		(size 17.145 3.9483)
+		(at 116.84 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c734342b-834e-44b1-b594-bf55ca6c6d2b")
+	)
+	(text_box "https://www.youtube.com"
+		(exclude_from_sim no)
+		(at 117.475 83.185 0)
+		(size 47.625 4.445)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -493,7 +503,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "4487dbfa-749b-4d33-b99e-8bac434f3b17")
+		(uuid "dd64e890-d8fb-4708-9821-a1a8057d73c2")
 	)
 	(no_connect
 		(at 116.205 68.58)
