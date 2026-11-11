@@ -2193,6 +2193,16 @@
 		)
 		(uuid "1ff51f18-9f1e-49d5-bf28-0dab80828142")
 	)
+	(label "B1"
+		(at 99.695 81.915 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3878d7dc-53ed-4293-a027-67ee92ddc923")
+	)
 	(label "U1B"
 		(at 168.91 55.245 0)
 		(effects
