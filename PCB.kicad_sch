@@ -4161,6 +4161,7 @@
 		(uuid "68525634-4f9c-4991-a0f9-6848523acf33")
 		(property "Reference" "D?"
 			(at 280.3525 44.45 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4171,6 +4172,7 @@
 		)
 		(property "Value" "LED"
 			(at 280.3525 46.99 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
