@@ -2169,6 +2169,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 83.185) (xy 227.33 83.185)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e465456a-a51d-4f8e-97d8-edfc8f6824b1")
+	)
+	(wire
+		(pts
 			(xy 212.09 59.69) (xy 212.09 48.895)
 		)
 		(stroke
@@ -2602,6 +2612,108 @@
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 231.14 83.185 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "101b0f92-a85b-4b58-b7a6-b9be9e4ee23b")
+		(property "Reference" "D?"
+			(at 231.14 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 231.14 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 231.14 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 231.14 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 231.14 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea455c7e-c6a8-417f-a570-0f26b8a9cefd")
+		)
+		(pin "2"
+			(uuid "f867bfd8-12aa-45c4-bff9-112d9e74844e")
+		)
+		(instances
+			(project "PCB"
+				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
+					(reference "D?")
 					(unit 1)
 				)
 			)
@@ -3674,6 +3786,7 @@
 		)
 		(property "Value" "R"
 			(at 218.44 80.01 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
