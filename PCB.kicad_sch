@@ -1519,6 +1519,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 48.895) (xy 262.89 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30fccb60-2dd0-4c25-884e-759850bb8c4e")
+	)
+	(wire
+		(pts
 			(xy 262.89 48.26) (xy 265.43 48.26)
 		)
 		(stroke
@@ -1546,6 +1556,16 @@
 			(type default)
 		)
 		(uuid "3d53c24c-8f95-4b9e-9506-dfe9cd775627")
+	)
+	(wire
+		(pts
+			(xy 240.665 48.895) (xy 262.89 48.895)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47eb030e-c33b-4cc9-aec6-41a8752ba655")
 	)
 	(wire
 		(pts
@@ -1726,16 +1746,6 @@
 			(type default)
 		)
 		(uuid "b4710eba-2394-4a94-8d69-fd739aa9add8")
-	)
-	(wire
-		(pts
-			(xy 262.89 48.895) (xy 262.89 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9024524-2743-4504-8b88-8cce580a6fee")
 	)
 	(wire
 		(pts
@@ -2304,7 +2314,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 247.015 44.45 180)
+		(at 236.855 48.895 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2315,7 +2325,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d2217b4-98f2-4f87-bd1e-54e67ac93a56")
 		(property "Reference" "D?"
-			(at 247.015 38.1 0)
+			(at 236.855 42.545 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2325,7 +2335,7 @@
 			)
 		)
 		(property "Value" "D"
-			(at 247.015 40.64 0)
+			(at 236.855 45.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2335,7 +2345,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.015 44.45 0)
+			(at 236.855 48.895 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2346,7 +2356,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.015 44.45 0)
+			(at 236.855 48.895 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2357,7 +2367,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 247.015 44.45 0)
+			(at 236.855 48.895 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2368,7 +2378,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 247.015 44.45 0)
+			(at 236.855 48.895 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2379,7 +2389,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 247.015 44.45 0)
+			(at 236.855 48.895 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
