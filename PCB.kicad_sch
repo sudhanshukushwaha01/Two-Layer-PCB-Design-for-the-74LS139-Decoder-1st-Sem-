@@ -1268,7 +1268,7 @@
 	(symbol
 		(lib_id "74xx:74LS139")
 		(at 213.995 62.865 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1277,7 +1277,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfbccb22-ee32-4c32-ad2c-2b8fc053118c")
-		(property "Reference" "U?"
+		(property "Reference" "U1"
 			(at 213.995 52.705 0)
 			(hide yes)
 			(show_name no)
@@ -1383,8 +1383,8 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "U?")
-					(unit 1)
+					(reference "U1")
+					(unit 3)
 				)
 			)
 		)
