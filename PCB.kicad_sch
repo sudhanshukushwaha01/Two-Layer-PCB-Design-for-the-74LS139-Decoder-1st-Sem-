@@ -1260,6 +1260,26 @@
 		)
 		(uuid "fdc25b19-d7d8-49bc-b5ae-b70106b96e0d")
 	)
+	(label "A0"
+		(at 97.79 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "51875015-a466-4ef8-963f-af9dc174c355")
+	)
+	(label "U1A"
+		(at 127.635 55.245 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53015218-6bf3-4590-acd0-c28bd2c333d0")
+	)
 	(label "A1"
 		(at 97.79 63.5 0)
 		(effects
