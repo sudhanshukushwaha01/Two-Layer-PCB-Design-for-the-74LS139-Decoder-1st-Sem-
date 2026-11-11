@@ -2223,6 +2223,16 @@
 		)
 		(uuid "51875015-a466-4ef8-963f-af9dc174c355")
 	)
+	(label "G1"
+		(at 99.695 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52370adc-c5db-491e-93cc-1e035c1d1a9e")
+	)
 	(label "U1A"
 		(at 127.635 55.245 0)
 		(effects
@@ -2242,16 +2252,6 @@
 			(justify left bottom)
 		)
 		(uuid "7907b5c9-f2dd-4ecd-8cb6-a8d89f502587")
-	)
-	(label "G2"
-		(at 100.33 76.835 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8359a79b-a337-4dec-b490-414023317729")
 	)
 	(label "+5V"
 		(at 160.655 22.225 0)
