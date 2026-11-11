@@ -452,6 +452,19 @@
 		)
 		(uuid "36c22504-95ff-4dd5-b50e-ef7518371fca")
 	)
+	(arc
+		(start 146.685 74.295)
+		(mid 146.685 74.295)
+		(end 146.685 74.295)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "74a25349-1f68-4256-abcd-16ea0b2636ca")
+	)
 	(text "IC"
 		(exclude_from_sim no)
 		(at 128.905 75.565 0)
