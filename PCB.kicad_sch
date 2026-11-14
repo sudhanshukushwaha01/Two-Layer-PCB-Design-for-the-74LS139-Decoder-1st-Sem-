@@ -3068,6 +3068,16 @@
 		)
 		(uuid "fe4743ef-a8b1-475e-a8c3-3e53f99318a4")
 	)
+	(label "D7"
+		(at 231.14 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d6e7dc2-6e2c-43b9-a97b-f47652c0a771")
+	)
 	(label "R6"
 		(at 212.725 84.455 0)
 		(effects
