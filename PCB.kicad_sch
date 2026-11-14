@@ -3315,6 +3315,16 @@
 		)
 		(uuid "9fb5a83b-afb3-4275-b657-0961c8a877f9")
 	)
+	(label "+5V"
+		(at 105.41 27.305 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa2e26c4-f04a-409e-9369-c1cdf65bac09")
+	)
 	(label "D3"
 		(at 238.125 62.23 0)
 		(effects
@@ -3384,16 +3394,6 @@
 			(justify left bottom)
 		)
 		(uuid "df6673ca-a569-4090-9736-37e4941bc1a3")
-	)
-	(label "+5"
-		(at 104.775 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e1c59362-43fd-4d39-9465-2568afcbe043")
 	)
 	(label "Inputs"
 		(at 87.63 58.42 0)
