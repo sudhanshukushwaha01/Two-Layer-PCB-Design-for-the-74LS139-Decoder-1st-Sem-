@@ -3138,6 +3138,16 @@
 		)
 		(uuid "40e9cf34-d0ad-4582-a92a-d960a9d3c638")
 	)
+	(label "C1"
+		(at 127.635 40.005 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "411c9393-78d0-40c1-aca5-8e59f2d4f033")
+	)
 	(label "A0"
 		(at 97.79 66.04 0)
 		(effects
