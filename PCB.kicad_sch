@@ -2451,7 +2451,7 @@
 	)
 	(text "+5V"
 		(exclude_from_sim no)
-		(at 107.315 26.67 0)
+		(at 110.49 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
