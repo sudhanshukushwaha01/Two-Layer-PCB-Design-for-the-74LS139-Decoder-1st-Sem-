@@ -2636,6 +2636,12 @@
 		(uuid "8a54e382-2b7c-41f7-8f22-6c1795696d8d")
 	)
 	(junction
+		(at 115.57 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a755ef73-5682-457e-ab3e-f42b7de2be0c")
+	)
+	(junction
 		(at 202.565 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3143,13 +3149,13 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 112.395) (xy 181.61 113.665)
+			(xy 115.57 96.52) (xy 118.745 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7f1f8ea8-7dc9-411b-919c-210418679a5b")
+		(uuid "85172e6e-8024-4cf8-8380-2030f2ebe85f")
 	)
 	(wire
 		(pts
@@ -3320,6 +3326,16 @@
 			(type default)
 		)
 		(uuid "c341cef1-b857-4678-ad10-57d4684a6ad7")
+	)
+	(wire
+		(pts
+			(xy 115.57 96.52) (xy 115.57 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7dacc75-3572-4534-94d3-2f28124d533b")
 	)
 	(wire
 		(pts
@@ -3533,7 +3549,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.885 96.52) (xy 118.745 96.52)
+			(xy 95.885 96.52) (xy 115.57 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3610,6 +3626,16 @@
 			(type default)
 		)
 		(uuid "fdfb4a02-37ef-4762-8f72-05e23a250584")
+	)
+	(wire
+		(pts
+			(xy 115.57 102.87) (xy 202.565 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fef8f7df-602c-4fd8-86dd-c787a5619704")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
