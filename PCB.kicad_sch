@@ -2084,7 +2084,7 @@
 		)
 		(uuid "39dfb85a-f85c-49ae-bd71-8a896d4403d4")
 	)
-	(text "Decoder-2\nInputs"
+	(text "Decoder-3\nInputs"
 		(exclude_from_sim no)
 		(at 93.345 87.63 0)
 		(effects
