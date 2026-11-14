@@ -4108,6 +4108,7 @@
 		)
 		(property "Value" "C"
 			(at 127 34.925 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
