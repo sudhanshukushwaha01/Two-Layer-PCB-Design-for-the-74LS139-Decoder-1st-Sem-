@@ -5329,7 +5329,7 @@
 	(symbol
 		(lib_id "Device:LED")
 		(at 238.76 64.77 0)
-		(mirror y)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5340,7 +5340,7 @@
 		(fields_autoplaced yes)
 		(uuid "eab35450-5ebc-4c5b-b69b-1d8f5df9eec3")
 		(property "Reference" "D?"
-			(at 240.3475 59.055 0)
+			(at 237.1725 70.485 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5351,7 +5351,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 240.3475 61.595 0)
+			(at 237.1725 67.945 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
