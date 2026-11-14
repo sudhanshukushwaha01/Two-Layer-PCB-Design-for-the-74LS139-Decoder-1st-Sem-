@@ -2064,6 +2064,16 @@
 		)
 		(uuid "1c312cad-7fd1-496b-ac1c-49a9b54727b9")
 	)
+	(text "J1\nPower In"
+		(exclude_from_sim no)
+		(at 99.06 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "212a98aa-7d14-4486-af11-7914eb32bd70")
+	)
 	(text "Decoder-2\nOutputs"
 		(exclude_from_sim no)
 		(at 274.955 77.47 0)
@@ -2143,6 +2153,26 @@
 			)
 		)
 		(uuid "b113cdc9-09dc-483b-bb47-1a9352102a8b")
+	)
+	(text "C1"
+		(exclude_from_sim no)
+		(at 128.27 32.385 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c37ee9e3-e4d0-4244-be2c-3ab0afa4ee8d")
+	)
+	(text "+5V"
+		(exclude_from_sim no)
+		(at 107.315 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c6bb654f-972b-46ec-8756-3d77bfce12eb")
 	)
 	(text ""
 		(exclude_from_sim no)
@@ -3254,16 +3284,6 @@
 		)
 		(uuid "39f1904b-bb07-4d64-a057-461dbb38f284")
 	)
-	(label "C1"
-		(at 127 35.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "411c9393-78d0-40c1-aca5-8e59f2d4f033")
-	)
 	(label "R2"
 		(at 221.615 54.61 0)
 		(effects
@@ -3394,16 +3414,6 @@
 			(justify left bottom)
 		)
 		(uuid "9fb5a83b-afb3-4275-b657-0961c8a877f9")
-	)
-	(label "+5V"
-		(at 105.41 27.305 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa2e26c4-f04a-409e-9369-c1cdf65bac09")
 	)
 	(label "D3"
 		(at 238.125 62.23 0)
