@@ -3078,6 +3078,16 @@
 		)
 		(uuid "03694a06-7ffc-4e86-80c0-09e6f5c635ac")
 	)
+	(label "Inputs-2"
+		(at 86.36 89.535 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "08558aac-2bdc-44bf-8a12-ba84ea326813")
+	)
 	(label "R6"
 		(at 212.725 84.455 0)
 		(effects
@@ -3097,6 +3107,16 @@
 			(justify left bottom)
 		)
 		(uuid "209255f6-73bc-4b99-a348-91ac5c45ffa4")
+	)
+	(label "Decoder 1"
+		(at 86.36 56.515 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23e9bd77-7d6e-4207-b931-ea49f5c8c8eb")
 	)
 	(label "D6"
 		(at 231.14 84.455 0)
@@ -3148,6 +3168,16 @@
 			(justify left bottom)
 		)
 		(uuid "4c48b14d-f4e2-4e4f-b8a5-d33808c35260")
+	)
+	(label "Decoder -2"
+		(at 86.36 86.995 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5149674a-1796-40c7-868a-481b45cc451e")
 	)
 	(label "A0"
 		(at 97.79 66.04 0)
@@ -3328,6 +3358,16 @@
 			(justify left bottom)
 		)
 		(uuid "df6673ca-a569-4090-9736-37e4941bc1a3")
+	)
+	(label "Inputs"
+		(at 87.63 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8b1138a-5d89-4a6e-9710-f157dec8a5e9")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
