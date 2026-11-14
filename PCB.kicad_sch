@@ -2074,6 +2074,16 @@
 		)
 		(uuid "212a98aa-7d14-4486-af11-7914eb32bd70")
 	)
+	(text "A1"
+		(exclude_from_sim no)
+		(at 98.425 93.345 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3067e90a-53c3-4861-901d-b880815092cf")
+	)
 	(text "Decoder-2\nOutputs"
 		(exclude_from_sim no)
 		(at 274.955 77.47 0)
@@ -2114,6 +2124,16 @@
 		)
 		(uuid "41f3fee5-30ac-4eae-b5a5-3cc80d833cc5")
 	)
+	(text "A0"
+		(exclude_from_sim no)
+		(at 98.425 95.885 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5541f065-e4af-4a85-a86f-9c0cba6e54d1")
+	)
 	(text "Y1"
 		(exclude_from_sim no)
 		(at 265.43 83.185 0)
@@ -2123,6 +2143,16 @@
 			)
 		)
 		(uuid "6c2d8c81-a857-4c36-b42a-0379e329ccd8")
+	)
+	(text "G2"
+		(exclude_from_sim no)
+		(at 97.79 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7fb6190a-dfdb-43bb-a800-5a2e2ac7bbd2")
 	)
 	(text "Y3"
 		(exclude_from_sim no)
@@ -3244,16 +3274,6 @@
 		)
 		(uuid "fe4743ef-a8b1-475e-a8c3-3e53f99318a4")
 	)
-	(label "A0"
-		(at 96.52 98.425 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "018b776a-4972-4fc4-ad29-291624a303b8")
-	)
 	(label "D7"
 		(at 231.14 90.17 0)
 		(effects
@@ -3293,16 +3313,6 @@
 			(justify left bottom)
 		)
 		(uuid "35d0da78-3394-4369-a756-b157d2bc2b4f")
-	)
-	(label "A1"
-		(at 97.155 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "39f1904b-bb07-4d64-a057-461dbb38f284")
 	)
 	(label "R2"
 		(at 221.615 54.61 0)
@@ -3454,16 +3464,6 @@
 			(justify left bottom)
 		)
 		(uuid "db1c1814-d241-447a-8114-46fe5071b611")
-	)
-	(label "G2"
-		(at 96.52 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f8fcd2d9-12b6-4207-918b-258bc5f0cdad")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
