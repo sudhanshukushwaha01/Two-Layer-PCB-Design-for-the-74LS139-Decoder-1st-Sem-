@@ -3139,7 +3139,7 @@
 		(uuid "40e9cf34-d0ad-4582-a92a-d960a9d3c638")
 	)
 	(label "C1"
-		(at 127.635 40.005 0)
+		(at 127 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
