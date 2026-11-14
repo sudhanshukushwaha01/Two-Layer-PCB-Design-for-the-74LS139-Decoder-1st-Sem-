@@ -2231,7 +2231,7 @@
 	)
 	(text "Decoder-2\nOutputs"
 		(exclude_from_sim no)
-		(at 274.955 77.47 0)
+		(at 215.265 71.755 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3413,16 +3413,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 81.28) (xy 255.27 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df17cfee-4076-4b39-a2ff-3bfa18afec6f")
-	)
-	(wire
-		(pts
 			(xy 193.675 60.96) (xy 202.565 60.96)
 		)
 		(stroke
@@ -3783,7 +3773,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 271.145 83.82 0)
+		(at 213.995 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3794,7 +3784,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c0395cf-3810-469d-9c5c-24e80c60c1de")
 		(property "Reference" "J5"
-			(at 274.32 85.0899 0)
+			(at 217.17 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3805,7 +3795,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 274.32 86.3599 0)
+			(at 217.17 81.2799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3817,7 +3807,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.145 83.82 0)
+			(at 213.995 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3828,7 +3818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.145 83.82 0)
+			(at 213.995 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3839,7 +3829,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 271.145 83.82 0)
+			(at 213.995 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
