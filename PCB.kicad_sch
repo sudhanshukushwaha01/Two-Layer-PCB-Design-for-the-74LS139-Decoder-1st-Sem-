@@ -2747,6 +2747,16 @@
 	)
 	(wire
 		(pts
+			(xy 202.565 64.135) (xy 158.75 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15267861-8a42-40ec-81da-7c5bc24a4dc5")
+	)
+	(wire
+		(pts
 			(xy 210.82 119.38) (xy 210.82 124.46)
 		)
 		(stroke
@@ -2844,6 +2854,16 @@
 			(type default)
 		)
 		(uuid "2b336de8-493e-4002-8137-34ce9843d307")
+	)
+	(wire
+		(pts
+			(xy 210.82 71.12) (xy 202.565 64.135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c3cbcbd-b53a-4976-bc40-0c0717cd7ff8")
 	)
 	(wire
 		(pts
@@ -3547,16 +3567,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.105 65.405) (xy 210.82 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea2d7583-b600-4ba9-9777-885b3996b7e0")
-	)
-	(wire
-		(pts
 			(xy 149.86 87.63) (xy 167.005 87.63)
 		)
 		(stroke
@@ -3667,16 +3677,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 65.405) (xy 199.39 62.865)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f999f5bf-ea21-42eb-8541-ec67e18234b2")
-	)
-	(wire
-		(pts
 			(xy 124.46 88.9) (xy 124.46 90.17)
 		)
 		(stroke
@@ -3704,16 +3704,6 @@
 			(type default)
 		)
 		(uuid "fef8f7df-602c-4fd8-86dd-c787a5619704")
-	)
-	(wire
-		(pts
-			(xy 165.735 62.23) (xy 173.355 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff53b523-64c9-43e9-b2b5-e6f2e1b74acf")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
