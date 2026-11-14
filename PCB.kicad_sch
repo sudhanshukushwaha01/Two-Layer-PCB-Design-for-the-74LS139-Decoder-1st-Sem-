@@ -2311,7 +2311,7 @@
 	)
 	(text "D7"
 		(exclude_from_sim no)
-		(at 230.505 90.17 0)
+		(at 176.53 92.075 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2351,7 +2351,7 @@
 	)
 	(text "D6"
 		(exclude_from_sim no)
-		(at 229.235 83.82 0)
+		(at 177.165 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
