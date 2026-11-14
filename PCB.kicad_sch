@@ -2054,6 +2054,16 @@
 		)
 		(uuid "74a25349-1f68-4256-abcd-16ea0b2636ca")
 	)
+	(text "Decoder-1\nOutputs"
+		(exclude_from_sim no)
+		(at 277.495 48.895 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "39dfb85a-f85c-49ae-bd71-8a896d4403d4")
+	)
 	(text ""
 		(exclude_from_sim no)
 		(at 116.84 81.28 0)
