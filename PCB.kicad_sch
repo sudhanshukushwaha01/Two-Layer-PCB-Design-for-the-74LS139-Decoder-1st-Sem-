@@ -2294,6 +2294,16 @@
 		)
 		(uuid "ccb4112f-b615-40cc-83d3-0e72013c8c93")
 	)
+	(text "R5"
+		(exclude_from_sim no)
+		(at 213.995 78.105 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d887c66c-902f-410a-a288-c0985a22098a")
+	)
 	(text "G1"
 		(exclude_from_sim no)
 		(at 99.06 60.325 0)
@@ -2313,6 +2323,16 @@
 			)
 		)
 		(uuid "f2df30e0-a593-49ac-b68f-3736cec99de4")
+	)
+	(text "R4"
+		(exclude_from_sim no)
+		(at 223.52 69.215 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f3bbe053-6218-4d4e-b9cb-f1a8851d61a3")
 	)
 	(text "Y0"
 		(exclude_from_sim no)
@@ -3377,16 +3397,6 @@
 			(justify left bottom)
 		)
 		(uuid "6c984fc6-0a98-4875-b5e4-255805c2adad")
-	)
-	(label "R5"
-		(at 213.36 78.105 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6cdc3a6e-7bdc-40cf-a367-9001e45d7cd8")
 	)
 	(label "R8"
 		(at 212.725 99.06 0)
