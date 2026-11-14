@@ -3378,16 +3378,6 @@
 		)
 		(uuid "03694a06-7ffc-4e86-80c0-09e6f5c635ac")
 	)
-	(label "D6"
-		(at 231.14 84.455 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "35d0da78-3394-4369-a756-b157d2bc2b4f")
-	)
 	(label "D8"
 		(at 232.41 98.425 0)
 		(effects
@@ -3397,26 +3387,6 @@
 			(justify left bottom)
 		)
 		(uuid "6c984fc6-0a98-4875-b5e4-255805c2adad")
-	)
-	(label "D5"
-		(at 231.14 78.105 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b48d904d-7dad-487d-9173-72495012ab27")
-	)
-	(label "D4"
-		(at 237.49 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b50c84da-089d-4d96-ae7b-3950a2d6ba1c")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
