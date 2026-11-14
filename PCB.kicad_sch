@@ -3069,14 +3069,14 @@
 		(uuid "fe4743ef-a8b1-475e-a8c3-3e53f99318a4")
 	)
 	(label "D7"
-		(at 231.14 97.79 0)
+		(at 231.14 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "0d6e7dc2-6e2c-43b9-a97b-f47652c0a771")
+		(uuid "03694a06-7ffc-4e86-80c0-09e6f5c635ac")
 	)
 	(label "R6"
 		(at 212.725 84.455 0)
@@ -3188,6 +3188,16 @@
 			(justify left bottom)
 		)
 		(uuid "6be1fee1-e0ba-46e6-a762-afb72aaeb93a")
+	)
+	(label "D8"
+		(at 232.41 98.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c984fc6-0a98-4875-b5e4-255805c2adad")
 	)
 	(label "R5"
 		(at 213.36 78.105 0)
