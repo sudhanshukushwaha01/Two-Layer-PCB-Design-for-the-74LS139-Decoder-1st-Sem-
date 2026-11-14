@@ -3068,6 +3068,16 @@
 		)
 		(uuid "fe4743ef-a8b1-475e-a8c3-3e53f99318a4")
 	)
+	(label "R6"
+		(at 212.725 84.455 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d5602de-d8ab-457e-8111-57df8f2b838a")
+	)
 	(label "J1"
 		(at 98.425 21.59 0)
 		(effects
@@ -3139,6 +3149,16 @@
 		)
 		(uuid "55321db0-f468-4ae0-9408-36453377f97f")
 	)
+	(label "R5"
+		(at 213.36 78.105 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cdc3a6e-7bdc-40cf-a367-9001e45d7cd8")
+	)
 	(label "A1"
 		(at 97.79 63.5 0)
 		(effects
@@ -3148,6 +3168,26 @@
 			(justify left bottom)
 		)
 		(uuid "7907b5c9-f2dd-4ecd-8cb6-a8d89f502587")
+	)
+	(label "R8"
+		(at 212.725 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9415d652-49f5-4cb1-8050-23ab18866150")
+	)
+	(label "R7"
+		(at 212.09 90.805 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fb5a83b-afb3-4275-b657-0961c8a877f9")
 	)
 	(label "Power In"
 		(at 95.885 24.13 0)
