@@ -2578,6 +2578,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 56.515) (xy 233.045 56.515)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83b340c5-088d-40e5-9bf4-456cfbbd87ac")
+	)
+	(wire
+		(pts
 			(xy 197.485 56.515) (xy 197.485 62.23)
 		)
 		(stroke
@@ -2885,6 +2895,16 @@
 			(type default)
 		)
 		(uuid "ec7bd6fc-596d-4065-8b16-14a63731f99c")
+	)
+	(wire
+		(pts
+			(xy 240.665 56.515) (xy 254.635 56.515)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee97b8eb-7079-47e9-bd3b-c302e73465ae")
 	)
 	(wire
 		(pts
