@@ -2211,7 +2211,7 @@
 	)
 	(text "R8"
 		(exclude_from_sim no)
-		(at 213.36 97.79 0)
+		(at 165.1 97.155 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2291,7 +2291,7 @@
 	)
 	(text "R7"
 		(exclude_from_sim no)
-		(at 212.725 90.17 0)
+		(at 165.1 92.075 0)
 		(effects
 			(font
 				(size 1.27 1.27)
