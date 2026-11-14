@@ -2134,6 +2134,16 @@
 		)
 		(uuid "876f83ab-f919-498d-b36a-ba57c7b00f9a")
 	)
+	(text "U1B\n74139"
+		(exclude_from_sim no)
+		(at 155.575 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9219acfc-5179-42a9-a833-2778d55fe96c")
+	)
 	(text "U1A\n74139"
 		(exclude_from_sim no)
 		(at 129.54 53.975 0)
