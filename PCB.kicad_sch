@@ -2491,7 +2491,7 @@
 	)
 	(text "D3"
 		(exclude_from_sim no)
-		(at 237.49 62.23 0)
+		(at 189.865 59.055 0)
 		(effects
 			(font
 				(size 1.27 1.27)
