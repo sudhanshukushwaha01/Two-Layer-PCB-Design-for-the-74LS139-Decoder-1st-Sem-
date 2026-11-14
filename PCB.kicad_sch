@@ -4270,7 +4270,7 @@
 	(symbol
 		(lib_id "74xx:74LS139")
 		(at 111.125 116.205 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4279,7 +4279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "590de755-72c9-4c52-91df-c138316084b9")
-		(property "Reference" "U?"
+		(property "Reference" "U1"
 			(at 111.125 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4383,8 +4383,8 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "U?")
-					(unit 1)
+					(reference "U1")
+					(unit 3)
 				)
 			)
 		)
