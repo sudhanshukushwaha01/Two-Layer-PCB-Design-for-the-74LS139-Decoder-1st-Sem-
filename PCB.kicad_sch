@@ -3224,16 +3224,6 @@
 		)
 		(uuid "209255f6-73bc-4b99-a348-91ac5c45ffa4")
 	)
-	(label "Decoder 1"
-		(at 86.36 56.515 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "23e9bd77-7d6e-4207-b931-ea49f5c8c8eb")
-	)
 	(label "D6"
 		(at 231.14 84.455 0)
 		(effects
@@ -3494,16 +3484,6 @@
 			(justify left bottom)
 		)
 		(uuid "df6673ca-a569-4090-9736-37e4941bc1a3")
-	)
-	(label "Inputs"
-		(at 87.63 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f8b1138a-5d89-4a6e-9710-f157dec8a5e9")
 	)
 	(label "G2"
 		(at 96.52 91.44 0)
