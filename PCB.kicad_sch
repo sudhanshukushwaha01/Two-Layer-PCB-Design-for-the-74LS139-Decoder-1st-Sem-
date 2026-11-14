@@ -3078,6 +3078,26 @@
 		)
 		(uuid "1d5602de-d8ab-457e-8111-57df8f2b838a")
 	)
+	(label "D1"
+		(at 236.22 46.355 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "209255f6-73bc-4b99-a348-91ac5c45ffa4")
+	)
+	(label "D6"
+		(at 231.14 84.455 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "35d0da78-3394-4369-a756-b157d2bc2b4f")
+	)
 	(label "J1"
 		(at 98.425 21.59 0)
 		(effects
@@ -3149,6 +3169,16 @@
 		)
 		(uuid "55321db0-f468-4ae0-9408-36453377f97f")
 	)
+	(label "D2"
+		(at 236.22 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6be1fee1-e0ba-46e6-a762-afb72aaeb93a")
+	)
 	(label "R5"
 		(at 213.36 78.105 0)
 		(effects
@@ -3158,6 +3188,16 @@
 			(justify left bottom)
 		)
 		(uuid "6cdc3a6e-7bdc-40cf-a367-9001e45d7cd8")
+	)
+	(label "D6"
+		(at 231.14 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "750f10e7-4ffb-48e6-a585-35ec7e417ced")
 	)
 	(label "A1"
 		(at 97.79 63.5 0)
@@ -3188,6 +3228,36 @@
 			(justify left bottom)
 		)
 		(uuid "9fb5a83b-afb3-4275-b657-0961c8a877f9")
+	)
+	(label "D3"
+		(at 238.125 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "af4b1fd7-9ab9-49bc-bdc2-6d84f45b4da8")
+	)
+	(label "D5"
+		(at 231.14 78.105 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b48d904d-7dad-487d-9173-72495012ab27")
+	)
+	(label "D4"
+		(at 237.49 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b50c84da-089d-4d96-ae7b-3950a2d6ba1c")
 	)
 	(label "Power In"
 		(at 95.885 24.13 0)
