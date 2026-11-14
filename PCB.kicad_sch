@@ -2501,7 +2501,7 @@
 	)
 	(text "R5"
 		(exclude_from_sim no)
-		(at 213.995 78.105 0)
+		(at 165.1 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2531,7 +2531,7 @@
 	)
 	(text "R6"
 		(exclude_from_sim no)
-		(at 213.995 83.82 0)
+		(at 166.37 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
