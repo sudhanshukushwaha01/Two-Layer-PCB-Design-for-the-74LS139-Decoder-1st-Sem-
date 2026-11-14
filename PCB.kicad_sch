@@ -2691,6 +2691,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 66.04) (xy 76.2 42.545)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f0f214-e496-4784-a2f7-2e245ee77896")
+	)
+	(wire
+		(pts
 			(xy 201.295 85.725) (xy 209.55 85.725)
 		)
 		(stroke
@@ -2841,6 +2851,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 91.44) (xy 76.2 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b336de8-493e-4002-8137-34ce9843d307")
+	)
+	(wire
+		(pts
 			(xy 197.485 56.515) (xy 218.44 56.515)
 		)
 		(stroke
@@ -2948,6 +2968,16 @@
 			(type default)
 		)
 		(uuid "545bb9ff-290e-4da9-81b6-1b97681d3d01")
+	)
+	(wire
+		(pts
+			(xy 76.2 42.545) (xy 113.665 42.545)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57979045-7571-45c1-a9c3-3693d665d7b3")
 	)
 	(wire
 		(pts
@@ -3448,6 +3478,16 @@
 			(type default)
 		)
 		(uuid "df17cfee-4076-4b39-a2ff-3bfa18afec6f")
+	)
+	(wire
+		(pts
+			(xy 113.665 42.545) (xy 113.665 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e195df3c-6261-48c9-9fd3-fe17932565af")
 	)
 	(wire
 		(pts
@@ -4025,6 +4065,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 76.2 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43cddc21-7c25-4b06-ba88-58954625f33c")
+		(property "Reference" "#PWR04"
+			(at 76.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c1a2205-84fb-427c-b638-0d2d4d3aac1a")
+		)
+		(instances
+			(project "PCB"
+				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 99.06 27.94 0)
 		(mirror y)
@@ -4269,8 +4387,8 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS139")
-		(at 111.125 116.205 0)
-		(unit 1)
+		(at 76.2 78.74 0)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4279,8 +4397,9 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "590de755-72c9-4c52-91df-c138316084b9")
-		(property "Reference" "U?"
-			(at 111.125 106.68 0)
+		(property "Reference" "U1"
+			(at 76.2 69.215 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4290,7 +4409,8 @@
 			)
 		)
 		(property "Value" "74LS139"
-			(at 111.125 109.22 0)
+			(at 76.2 71.755 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4300,7 +4420,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.125 116.205 0)
+			(at 76.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4311,7 +4431,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74ls139a.pdf"
-			(at 111.125 116.205 0)
+			(at 76.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4322,7 +4442,7 @@
 			)
 		)
 		(property "Description" "Dual Decoder 1 of 4, Active low outputs"
-			(at 111.125 116.205 0)
+			(at 76.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4383,8 +4503,8 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "U?")
-					(unit 1)
+					(reference "U1")
+					(unit 3)
 				)
 			)
 		)
