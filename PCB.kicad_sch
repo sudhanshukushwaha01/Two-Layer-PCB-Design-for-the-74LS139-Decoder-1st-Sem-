@@ -3378,16 +3378,6 @@
 		)
 		(uuid "03694a06-7ffc-4e86-80c0-09e6f5c635ac")
 	)
-	(label "D1"
-		(at 236.22 46.355 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "209255f6-73bc-4b99-a348-91ac5c45ffa4")
-	)
 	(label "D6"
 		(at 231.14 84.455 0)
 		(effects
@@ -3398,16 +3388,6 @@
 		)
 		(uuid "35d0da78-3394-4369-a756-b157d2bc2b4f")
 	)
-	(label "D2"
-		(at 236.22 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6be1fee1-e0ba-46e6-a762-afb72aaeb93a")
-	)
 	(label "D8"
 		(at 232.41 98.425 0)
 		(effects
@@ -3417,16 +3397,6 @@
 			(justify left bottom)
 		)
 		(uuid "6c984fc6-0a98-4875-b5e4-255805c2adad")
-	)
-	(label "D3"
-		(at 238.125 62.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "af4b1fd7-9ab9-49bc-bdc2-6d84f45b4da8")
 	)
 	(label "D5"
 		(at 231.14 78.105 0)
