@@ -3254,16 +3254,6 @@
 		)
 		(uuid "39f1904b-bb07-4d64-a057-461dbb38f284")
 	)
-	(label "J1"
-		(at 98.425 21.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40e9cf34-d0ad-4582-a92a-d960a9d3c638")
-	)
 	(label "C1"
 		(at 127 35.56 0)
 		(effects
@@ -3444,16 +3434,6 @@
 			(justify left bottom)
 		)
 		(uuid "b50c84da-089d-4d96-ae7b-3950a2d6ba1c")
-	)
-	(label "Power In"
-		(at 95.885 24.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bcd048fd-419e-46bc-bf6b-4fb712410d3f")
 	)
 	(label "G1"
 		(at 97.79 60.325 0)
