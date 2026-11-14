@@ -3108,6 +3108,16 @@
 		)
 		(uuid "53015218-6bf3-4590-acd0-c28bd2c333d0")
 	)
+	(label "R1"
+		(at 220.98 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55321db0-f468-4ae0-9408-36453377f97f")
+	)
 	(label "A1"
 		(at 97.79 63.5 0)
 		(effects
