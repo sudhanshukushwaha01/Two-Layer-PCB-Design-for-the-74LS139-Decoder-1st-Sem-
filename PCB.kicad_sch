@@ -4281,6 +4281,7 @@
 		(uuid "590de755-72c9-4c52-91df-c138316084b9")
 		(property "Reference" "U1"
 			(at 111.125 106.68 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4291,6 +4292,7 @@
 		)
 		(property "Value" "74LS139"
 			(at 111.125 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
