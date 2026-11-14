@@ -2054,6 +2054,16 @@
 		)
 		(uuid "74a25349-1f68-4256-abcd-16ea0b2636ca")
 	)
+	(text "Y2"
+		(exclude_from_sim no)
+		(at 264.16 86.995 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1c312cad-7fd1-496b-ac1c-49a9b54727b9")
+	)
 	(text "Decoder-2\nOutputs"
 		(exclude_from_sim no)
 		(at 274.955 77.47 0)
@@ -2073,6 +2083,36 @@
 			)
 		)
 		(uuid "39dfb85a-f85c-49ae-bd71-8a896d4403d4")
+	)
+	(text "Y1"
+		(exclude_from_sim no)
+		(at 265.43 83.185 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6c2d8c81-a857-4c36-b42a-0379e329ccd8")
+	)
+	(text "Y3"
+		(exclude_from_sim no)
+		(at 264.795 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "876f83ab-f919-498d-b36a-ba57c7b00f9a")
+	)
+	(text "Y0"
+		(exclude_from_sim no)
+		(at 266.065 80.645 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b113cdc9-09dc-483b-bb47-1a9352102a8b")
 	)
 	(text ""
 		(exclude_from_sim no)
