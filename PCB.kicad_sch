@@ -3074,6 +3074,16 @@
 		)
 		(uuid "fe4743ef-a8b1-475e-a8c3-3e53f99318a4")
 	)
+	(label "A0"
+		(at 96.52 98.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "018b776a-4972-4fc4-ad29-291624a303b8")
+	)
 	(label "D7"
 		(at 231.14 90.17 0)
 		(effects
@@ -3133,6 +3143,16 @@
 			(justify left bottom)
 		)
 		(uuid "35d0da78-3394-4369-a756-b157d2bc2b4f")
+	)
+	(label "A1"
+		(at 97.155 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39f1904b-bb07-4d64-a057-461dbb38f284")
 	)
 	(label "J1"
 		(at 98.425 21.59 0)
@@ -3374,6 +3394,16 @@
 			(justify left bottom)
 		)
 		(uuid "f8b1138a-5d89-4a6e-9710-f157dec8a5e9")
+	)
+	(label "G2"
+		(at 96.52 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8fcd2d9-12b6-4207-918b-258bc5f0cdad")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
