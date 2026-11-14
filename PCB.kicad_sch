@@ -2381,7 +2381,7 @@
 	)
 	(text "D4"
 		(exclude_from_sim no)
-		(at 237.49 69.215 0)
+		(at 190.5 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
