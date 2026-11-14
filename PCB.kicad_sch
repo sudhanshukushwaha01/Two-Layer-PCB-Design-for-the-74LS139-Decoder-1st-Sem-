@@ -2521,7 +2521,7 @@
 	)
 	(text "D8"
 		(exclude_from_sim no)
-		(at 233.045 97.79 0)
+		(at 177.165 97.155 0)
 		(effects
 			(font
 				(size 1.27 1.27)
