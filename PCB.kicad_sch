@@ -3204,16 +3204,6 @@
 		)
 		(uuid "03694a06-7ffc-4e86-80c0-09e6f5c635ac")
 	)
-	(label "Inputs-2"
-		(at 86.36 89.535 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "08558aac-2bdc-44bf-8a12-ba84ea326813")
-	)
 	(label "R6"
 		(at 212.725 84.455 0)
 		(effects
@@ -3294,16 +3284,6 @@
 			(justify left bottom)
 		)
 		(uuid "4c48b14d-f4e2-4e4f-b8a5-d33808c35260")
-	)
-	(label "Decoder -2"
-		(at 86.36 86.995 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5149674a-1796-40c7-868a-481b45cc451e")
 	)
 	(label "A0"
 		(at 97.79 66.04 0)
