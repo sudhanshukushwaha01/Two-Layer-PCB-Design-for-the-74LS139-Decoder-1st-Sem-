@@ -2084,6 +2084,16 @@
 		)
 		(uuid "39dfb85a-f85c-49ae-bd71-8a896d4403d4")
 	)
+	(text "Decoder-2\nInputs"
+		(exclude_from_sim no)
+		(at 93.345 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3ffbfdb0-80e6-4c0c-9791-2c028f7671a9")
+	)
 	(text "Y2"
 		(exclude_from_sim no)
 		(at 263.525 52.705 0)
