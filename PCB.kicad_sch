@@ -2691,6 +2691,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 90.805) (xy 123.825 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "040a7f32-6095-4f1a-82f9-a3c39ef391a9")
+	)
+	(wire
+		(pts
 			(xy 201.295 85.725) (xy 209.55 85.725)
 		)
 		(stroke
@@ -2731,16 +2741,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.175 88.9) (xy 142.24 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "124e5dfb-8f03-48b2-8289-af8e617fff2c")
-	)
-	(wire
-		(pts
 			(xy 141.605 59.69) (xy 189.23 59.69)
 		)
 		(stroke
@@ -2748,6 +2748,16 @@
 			(type default)
 		)
 		(uuid "12b1dd74-c052-4ea8-86f9-76f69af01f03")
+	)
+	(wire
+		(pts
+			(xy 107.315 91.44) (xy 107.315 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13d1cca3-0199-41c0-8068-891d98588aad")
 	)
 	(wire
 		(pts
@@ -2811,6 +2821,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.825 90.805) (xy 123.825 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "279cb56a-9fec-45af-a968-6926a2748f63")
+	)
+	(wire
+		(pts
 			(xy 255.27 112.395) (xy 181.61 112.395)
 		)
 		(stroke
@@ -2828,6 +2848,16 @@
 			(type default)
 		)
 		(uuid "282942ba-cb46-49b5-9272-9a231c6e761a")
+	)
+	(wire
+		(pts
+			(xy 107.315 86.36) (xy 116.84 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "283cce48-3924-4098-975a-c3eecd06335a")
 	)
 	(wire
 		(pts
@@ -3271,6 +3301,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.885 91.44) (xy 107.315 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a289b7eb-0628-4acc-ab90-0f517f2c0853")
+	)
+	(wire
+		(pts
 			(xy 255.27 55.88) (xy 255.27 56.515)
 		)
 		(stroke
@@ -3541,6 +3581,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 86.36) (xy 116.84 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f51fbae2-a05f-4894-b5da-ed1be11b1ed6")
+	)
+	(wire
+		(pts
 			(xy 132.715 96.52) (xy 132.715 112.395)
 		)
 		(stroke
@@ -3618,6 +3668,16 @@
 			(type default)
 		)
 		(uuid "fe4743ef-a8b1-475e-a8c3-3e53f99318a4")
+	)
+	(wire
+		(pts
+			(xy 123.825 88.9) (xy 142.24 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa1cea6-f4d3-40e8-883a-13ecddf39879")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
