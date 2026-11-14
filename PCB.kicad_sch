@@ -2937,16 +2937,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 64.77) (xy 165.735 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43d1d616-48eb-49f4-b264-178938132841")
-	)
-	(wire
-		(pts
 			(xy 168.275 121.92) (xy 168.275 124.46)
 		)
 		(stroke
@@ -3157,16 +3147,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 62.23) (xy 195.58 65.405)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7417897a-1f26-4832-a3d4-0e3b36e79c83")
-	)
-	(wire
-		(pts
 			(xy 132.08 57.785) (xy 132.08 56.515)
 		)
 		(stroke
@@ -3204,16 +3184,6 @@
 			(type default)
 		)
 		(uuid "7bf7773d-38ad-49f7-b30e-e04e12bbbef3")
-	)
-	(wire
-		(pts
-			(xy 173.355 62.23) (xy 179.705 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eae0bdc-b6da-46e6-8508-80f91b816304")
 	)
 	(wire
 		(pts
