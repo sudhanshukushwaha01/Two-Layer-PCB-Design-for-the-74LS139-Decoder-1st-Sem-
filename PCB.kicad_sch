@@ -3088,6 +3088,27 @@
 		)
 		(uuid "411c9393-78d0-40c1-aca5-8e59f2d4f033")
 	)
+	(label "R2"
+		(at 221.615 54.61 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c304798-2239-4aec-bb34-ad36603df511")
+	)
+	(label "R4"
+		(at 222.25 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c48b14d-f4e2-4e4f-b8a5-d33808c35260")
+	)
 	(label "A0"
 		(at 97.79 66.04 0)
 		(effects
@@ -3147,6 +3168,16 @@
 			(justify left bottom)
 		)
 		(uuid "c3ec58a4-9f72-4eb2-b17f-11ecd9c9eaba")
+	)
+	(label "R3"
+		(at 223.52 62.865 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db1c1814-d241-447a-8114-46fe5071b611")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
