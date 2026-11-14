@@ -2654,6 +2654,12 @@
 		(uuid "cdc5f585-7ac9-4169-8bf3-6a4a0b837db3")
 	)
 	(junction
+		(at 170.18 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d48f31ce-f20c-4e14-8a11-191874883131")
+	)
+	(junction
 		(at 202.565 50.165)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2856,6 +2862,16 @@
 			(type default)
 		)
 		(uuid "3876db57-9220-4676-bc46-2fa981d06384")
+	)
+	(wire
+		(pts
+			(xy 170.18 102.87) (xy 202.565 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3949ed42-01fa-4396-af64-73c8f2821dc0")
 	)
 	(wire
 		(pts
@@ -3399,6 +3415,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 102.87) (xy 170.18 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d96f06a4-e29a-4181-be36-8ce968d56cc0")
+	)
+	(wire
+		(pts
 			(xy 104.14 30.48) (xy 106.68 30.48)
 		)
 		(stroke
@@ -3629,7 +3655,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 102.87) (xy 202.565 102.87)
+			(xy 115.57 102.87) (xy 170.18 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3908,7 +3934,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 181.61 113.665 0)
+		(at 170.18 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3919,7 +3945,7 @@
 		(fields_autoplaced yes)
 		(uuid "2fece631-9eed-4c80-9e0b-c0a53eb67a49")
 		(property "Reference" "#PWR03"
-			(at 181.61 120.015 0)
+			(at 170.18 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3930,7 +3956,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 181.61 118.11 0)
+			(at 170.18 109.855 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3940,7 +3966,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 113.665 0)
+			(at 170.18 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3951,7 +3977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 113.665 0)
+			(at 170.18 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3962,7 +3988,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 181.61 113.665 0)
+			(at 170.18 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
