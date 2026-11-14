@@ -2137,12 +2137,6 @@
 		(uuid "71d7849f-1513-47b5-8470-b7cd03768102")
 	)
 	(junction
-		(at 255.27 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9832f1a6-4614-467e-afde-14c42275685a")
-	)
-	(junction
 		(at 255.27 48.895)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2167,6 +2161,12 @@
 		(uuid "cc334d7c-c551-4b83-b292-d1cf1bd1c5c6")
 	)
 	(junction
+		(at 255.27 46.355)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e414a7aa-34c5-4c02-bcea-73a1306e9604")
+	)
+	(junction
 		(at 132.715 100.965)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2183,16 +2183,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff64d6a2-a158-4c39-96d3-8568d75f7561")
-	)
-	(wire
-		(pts
-			(xy 255.27 27.94) (xy 255.27 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "032ba08b-c306-4a2d-8df8-dc38a6957cde")
 	)
 	(wire
 		(pts
@@ -2213,6 +2203,16 @@
 			(type default)
 		)
 		(uuid "084afeb0-3139-4a34-bebd-1bae1bbc5de1")
+	)
+	(wire
+		(pts
+			(xy 255.27 46.355) (xy 265.43 46.355)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cff24d7-71bd-4941-8b38-318fad2e683b")
 	)
 	(wire
 		(pts
@@ -2313,6 +2313,16 @@
 			(type default)
 		)
 		(uuid "27fb4cc8-f37e-4ac5-8eb3-1828ea9359e8")
+	)
+	(wire
+		(pts
+			(xy 265.43 48.26) (xy 265.43 46.355)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "282942ba-cb46-49b5-9272-9a231c6e761a")
 	)
 	(wire
 		(pts
@@ -2476,6 +2486,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 46.355) (xy 255.27 48.895)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fc651a2-3d01-4ff8-bb0a-a4d180ead3be")
+	)
+	(wire
+		(pts
 			(xy 225.425 48.895) (xy 233.045 48.895)
 		)
 		(stroke
@@ -2536,7 +2556,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 48.26) (xy 255.27 48.895)
+			(xy 255.27 27.94) (xy 255.27 46.355)
 		)
 		(stroke
 			(width 0)
@@ -2953,16 +2973,6 @@
 			(type default)
 		)
 		(uuid "d9d31210-0260-4437-95dc-7c77a4a3e611")
-	)
-	(wire
-		(pts
-			(xy 255.27 48.26) (xy 265.43 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df6d1094-d60f-4c1f-8e29-b242c83c6d9d")
 	)
 	(wire
 		(pts
