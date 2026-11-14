@@ -2618,12 +2618,6 @@
 		(uuid "71d7849f-1513-47b5-8470-b7cd03768102")
 	)
 	(junction
-		(at 163.195 88.265)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9a849b07-ad73-4d06-b88a-ee7073927f2d")
-	)
-	(junction
 		(at 255.27 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2710,16 +2704,6 @@
 			(type default)
 		)
 		(uuid "282942ba-cb46-49b5-9272-9a231c6e761a")
-	)
-	(wire
-		(pts
-			(xy 144.145 93.345) (xy 144.145 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b272d1a-ce1b-4e01-a2a4-5f87a8c1e9d7")
 	)
 	(wire
 		(pts
@@ -3110,16 +3094,6 @@
 			(type default)
 		)
 		(uuid "cd9b4d01-f4eb-4e83-8797-5fc76a7bbd73")
-	)
-	(wire
-		(pts
-			(xy 163.195 88.265) (xy 163.195 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d01064da-9842-48d5-8b0d-eb88a7c44863")
 	)
 	(wire
 		(pts
@@ -4659,7 +4633,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 168.275 94.615 90)
+		(at 167.005 93.345 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4670,7 +4644,7 @@
 		(fields_autoplaced yes)
 		(uuid "6a954fdf-6366-4c9a-a13c-a4c81dea8d6a")
 		(property "Reference" "R1"
-			(at 168.275 88.9 90)
+			(at 167.005 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,7 +4655,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 168.275 91.44 90)
+			(at 167.005 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4692,7 +4666,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.275 96.393 90)
+			(at 167.005 95.123 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4703,7 +4677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.275 94.615 0)
+			(at 167.005 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4714,7 +4688,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 168.275 94.615 0)
+			(at 167.005 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
