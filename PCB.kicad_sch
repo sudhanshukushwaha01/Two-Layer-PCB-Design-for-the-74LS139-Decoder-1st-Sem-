@@ -2084,6 +2084,16 @@
 		)
 		(uuid "212a98aa-7d14-4486-af11-7914eb32bd70")
 	)
+	(text "R8"
+		(exclude_from_sim no)
+		(at 213.36 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "28f9edd8-98e4-45f2-a86c-4db417eea9fa")
+	)
 	(text "A1"
 		(exclude_from_sim no)
 		(at 98.425 93.345 0)
@@ -2143,6 +2153,16 @@
 			)
 		)
 		(uuid "41f3fee5-30ac-4eae-b5a5-3cc80d833cc5")
+	)
+	(text "R7"
+		(exclude_from_sim no)
+		(at 212.725 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "478e5e4f-000d-4768-bc7b-2797aac590d2")
 	)
 	(text "A0"
 		(exclude_from_sim no)
@@ -2313,6 +2333,16 @@
 			)
 		)
 		(uuid "e6d208f5-5212-436e-8b25-e9855783841c")
+	)
+	(text "R6"
+		(exclude_from_sim no)
+		(at 213.995 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "edff7a9a-5025-4d83-9326-176233f94b54")
 	)
 	(text "Decoder-2\nInputs"
 		(exclude_from_sim no)
@@ -3348,16 +3378,6 @@
 		)
 		(uuid "03694a06-7ffc-4e86-80c0-09e6f5c635ac")
 	)
-	(label "R6"
-		(at 212.725 84.455 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1d5602de-d8ab-457e-8111-57df8f2b838a")
-	)
 	(label "D1"
 		(at 236.22 46.355 0)
 		(effects
@@ -3397,26 +3417,6 @@
 			(justify left bottom)
 		)
 		(uuid "6c984fc6-0a98-4875-b5e4-255805c2adad")
-	)
-	(label "R8"
-		(at 212.725 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9415d652-49f5-4cb1-8050-23ab18866150")
-	)
-	(label "R7"
-		(at 212.09 90.805 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9fb5a83b-afb3-4275-b657-0961c8a877f9")
 	)
 	(label "D3"
 		(at 238.125 62.23 0)
