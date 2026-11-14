@@ -3357,6 +3357,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.975 67.31) (xy 186.69 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e37dc22a-1512-4e94-9788-555db4dd22a1")
+	)
+	(wire
+		(pts
 			(xy 216.535 92.075) (xy 226.06 92.075)
 		)
 		(stroke
@@ -5874,7 +5884,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 237.49 71.755 0)
+		(at 190.5 67.31 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5886,7 +5896,7 @@
 		(fields_autoplaced yes)
 		(uuid "eab35450-5ebc-4c5b-b69b-1d8f5df9eec3")
 		(property "Reference" "D7"
-			(at 235.9025 77.47 0)
+			(at 188.9125 73.025 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,7 +5907,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 235.9025 74.93 0)
+			(at 188.9125 70.485 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5908,7 +5918,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 71.755 0)
+			(at 190.5 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5919,7 +5929,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 71.755 0)
+			(at 190.5 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5930,7 +5940,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 237.49 71.755 0)
+			(at 190.5 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5941,7 +5951,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 237.49 71.755 0)
+			(at 190.5 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
