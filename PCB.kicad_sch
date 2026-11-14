@@ -2576,6 +2576,12 @@
 		(uuid "00d8eddf-39b7-467f-a730-d3e87af15ad4")
 	)
 	(junction
+		(at 202.565 53.975)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0defea54-010a-4cd0-b06d-e86a0e10f74f")
+	)
+	(junction
 		(at 202.565 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2598,6 +2604,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ca0bb36-e0cc-4939-8225-0aa2bd1cdc4f")
+	)
+	(junction
+		(at 202.565 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d6bb5f3-6273-4b73-9d2d-f2d865ea4222")
 	)
 	(junction
 		(at 123.825 27.94)
@@ -2668,6 +2680,16 @@
 			(type default)
 		)
 		(uuid "00c92082-a4bf-4f30-8c3c-28d80a7d4b7b")
+	)
+	(wire
+		(pts
+			(xy 204.47 57.15) (xy 202.565 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b75331-4c83-4b20-891f-daef045191cc")
 	)
 	(wire
 		(pts
@@ -3031,6 +3053,16 @@
 	)
 	(wire
 		(pts
+			(xy 202.565 53.975) (xy 202.565 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72e652b5-698b-4d5f-9caa-2860c908eab4")
+	)
+	(wire
+		(pts
 			(xy 123.825 32.385) (xy 123.825 31.115)
 		)
 		(stroke
@@ -3121,6 +3153,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.915 56.515) (xy 204.47 56.515)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f3d9e6a-1f4d-4f1b-9831-432b0e2031ee")
+	)
+	(wire
+		(pts
 			(xy 144.145 93.98) (xy 161.29 93.98)
 		)
 		(stroke
@@ -3141,6 +3183,16 @@
 	)
 	(wire
 		(pts
+			(xy 202.565 57.15) (xy 202.565 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f2ab2e0-f5fd-463a-b47b-141d5dff07ff")
+	)
+	(wire
+		(pts
 			(xy 137.795 27.94) (xy 149.86 40.005)
 		)
 		(stroke
@@ -3148,6 +3200,16 @@
 			(type default)
 		)
 		(uuid "a665f353-c157-4dea-9b09-c0eafb6d0f8e")
+	)
+	(wire
+		(pts
+			(xy 202.565 53.975) (xy 208.915 53.975)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a951ec19-6615-45a4-bd78-8bf4ea0c9830")
 	)
 	(wire
 		(pts
@@ -3231,6 +3293,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 56.515) (xy 204.47 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4f906c4-9546-4414-aedc-e265fc70b31a")
+	)
+	(wire
+		(pts
 			(xy 115.57 96.52) (xy 115.57 102.87)
 		)
 		(stroke
@@ -3261,7 +3333,7 @@
 	)
 	(wire
 		(pts
-			(xy 202.565 55.88) (xy 202.565 60.96)
+			(xy 202.565 55.88) (xy 202.565 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3311,7 +3383,7 @@
 	)
 	(wire
 		(pts
-			(xy 202.565 50.165) (xy 202.565 55.88)
+			(xy 202.565 50.165) (xy 202.565 53.975)
 		)
 		(stroke
 			(width 0)
