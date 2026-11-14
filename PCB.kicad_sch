@@ -3368,26 +3368,6 @@
 		)
 		(uuid "fe4743ef-a8b1-475e-a8c3-3e53f99318a4")
 	)
-	(label "D7"
-		(at 231.14 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "03694a06-7ffc-4e86-80c0-09e6f5c635ac")
-	)
-	(label "D8"
-		(at 232.41 98.425 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6c984fc6-0a98-4875-b5e4-255805c2adad")
-	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 92.71 63.5 0)
