@@ -4244,7 +4244,7 @@
 	(symbol
 		(lib_id "Device:LED")
 		(at 238.76 58.42 0)
-		(mirror y)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4255,7 +4255,7 @@
 		(fields_autoplaced yes)
 		(uuid "68525634-4f9c-4991-a0f9-6848523acf33")
 		(property "Reference" "D?"
-			(at 240.3475 52.07 0)
+			(at 237.1725 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4266,7 +4266,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 240.3475 54.61 0)
+			(at 237.1725 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4420,7 +4420,7 @@
 	(symbol
 		(lib_id "Device:LED")
 		(at 236.855 52.705 0)
-		(mirror y)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4430,7 +4430,7 @@
 		(dnp no)
 		(uuid "7fe4c45f-c275-47a8-8722-6d5fe92197d7")
 		(property "Reference" "D?"
-			(at 238.4425 46.355 0)
+			(at 235.2675 59.055 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4441,7 +4441,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 236.855 49.53 0)
+			(at 236.855 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
