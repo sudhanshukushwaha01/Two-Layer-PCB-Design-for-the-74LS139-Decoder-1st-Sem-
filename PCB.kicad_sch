@@ -3199,16 +3199,6 @@
 		)
 		(uuid "6cdc3a6e-7bdc-40cf-a367-9001e45d7cd8")
 	)
-	(label "D6"
-		(at 231.14 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "750f10e7-4ffb-48e6-a585-35ec7e417ced")
-	)
 	(label "A1"
 		(at 97.79 63.5 0)
 		(effects
