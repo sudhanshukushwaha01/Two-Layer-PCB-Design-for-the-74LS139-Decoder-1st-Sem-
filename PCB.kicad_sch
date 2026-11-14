@@ -2190,7 +2190,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 58.42) (xy 234.95 58.42)
+			(xy 227.965 57.785) (xy 228.6 57.785)
 		)
 		(stroke
 			(width 0)
@@ -2397,6 +2397,16 @@
 			(type default)
 		)
 		(uuid "3a115075-1dcd-42e9-aa18-83fc09cd1ca9")
+	)
+	(wire
+		(pts
+			(xy 228.6 57.785) (xy 228.6 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c9740e5-74b9-4430-9055-9327a5ddfe30")
 	)
 	(wire
 		(pts
@@ -2720,6 +2730,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 58.42) (xy 234.95 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3790936-e895-4e8d-8fd1-679eebcf7d3d")
+	)
+	(wire
+		(pts
 			(xy 233.045 85.725) (xy 255.27 85.725)
 		)
 		(stroke
@@ -2870,6 +2890,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 57.785) (xy 215.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd1b527b-b575-4cdb-ac5c-e9652a9b2acf")
+	)
+	(wire
+		(pts
 			(xy 255.27 50.8) (xy 255.27 52.705)
 		)
 		(stroke
@@ -2877,16 +2907,6 @@
 			(type default)
 		)
 		(uuid "cd9b4d01-f4eb-4e83-8797-5fc76a7bbd73")
-	)
-	(wire
-		(pts
-			(xy 215.9 58.42) (xy 219.71 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cff19f42-ec45-45ba-a54a-de0c7c8c7be6")
 	)
 	(wire
 		(pts
@@ -5193,7 +5213,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 223.52 58.42 90)
+		(at 224.155 57.785 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5204,7 +5224,7 @@
 		(fields_autoplaced yes)
 		(uuid "e88cd953-e874-4d18-bb5f-389f277942e6")
 		(property "Reference" "R?"
-			(at 223.52 52.07 90)
+			(at 224.155 51.435 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5215,7 +5235,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 223.52 54.61 90)
+			(at 224.155 53.975 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5226,7 +5246,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 60.198 90)
+			(at 224.155 59.563 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5237,7 +5257,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 58.42 0)
+			(at 224.155 57.785 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5248,7 +5268,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 223.52 58.42 0)
+			(at 224.155 57.785 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
