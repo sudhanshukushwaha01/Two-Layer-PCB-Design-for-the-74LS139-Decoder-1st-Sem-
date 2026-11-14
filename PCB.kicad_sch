@@ -2551,7 +2551,7 @@
 	)
 	(text "R4"
 		(exclude_from_sim no)
-		(at 223.52 69.215 0)
+		(at 177.165 65.405 0)
 		(effects
 			(font
 				(size 1.27 1.27)
