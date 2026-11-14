@@ -5505,7 +5505,7 @@
 	(symbol
 		(lib_id "Device:LED")
 		(at 236.855 48.895 0)
-		(mirror y)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5515,7 +5515,7 @@
 		(dnp no)
 		(uuid "f008f08f-bc65-43aa-90a5-417d413121bc")
 		(property "Reference" "D?"
-			(at 238.4425 42.545 0)
+			(at 235.2675 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5526,7 +5526,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 236.855 44.45 0)
+			(at 236.855 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
