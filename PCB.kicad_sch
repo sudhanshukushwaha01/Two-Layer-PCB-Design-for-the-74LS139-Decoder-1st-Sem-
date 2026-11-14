@@ -2084,6 +2084,16 @@
 		)
 		(uuid "39dfb85a-f85c-49ae-bd71-8a896d4403d4")
 	)
+	(text "Y2"
+		(exclude_from_sim no)
+		(at 263.525 52.705 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "41f3fee5-30ac-4eae-b5a5-3cc80d833cc5")
+	)
 	(text "Y1"
 		(exclude_from_sim no)
 		(at 265.43 83.185 0)
@@ -2104,6 +2114,16 @@
 		)
 		(uuid "876f83ab-f919-498d-b36a-ba57c7b00f9a")
 	)
+	(text "Y1"
+		(exclude_from_sim no)
+		(at 264.16 50.165 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a0b91ea8-5902-45c3-b696-eddbb0adb0ca")
+	)
 	(text "Y0"
 		(exclude_from_sim no)
 		(at 266.065 80.645 0)
@@ -2123,6 +2143,26 @@
 			)
 		)
 		(uuid "c734342b-834e-44b1-b594-bf55ca6c6d2b")
+	)
+	(text "Y3"
+		(exclude_from_sim no)
+		(at 263.525 55.245 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c9dbfbe9-5cd4-40a2-9523-6edc3c901539")
+	)
+	(text "Y0"
+		(exclude_from_sim no)
+		(at 264.16 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f6576b9b-d717-4d18-88e3-ccf24f75304f")
 	)
 	(junction
 		(at 255.27 83.82)
