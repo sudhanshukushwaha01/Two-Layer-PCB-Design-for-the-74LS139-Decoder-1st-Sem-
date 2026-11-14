@@ -4268,6 +4268,128 @@
 		)
 	)
 	(symbol
+		(lib_id "74xx:74LS139")
+		(at 111.125 116.205 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "590de755-72c9-4c52-91df-c138316084b9")
+		(property "Reference" "U?"
+			(at 111.125 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LS139"
+			(at 111.125 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.125 116.205 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74ls139a.pdf"
+			(at 111.125 116.205 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Decoder 1 of 4, Active low outputs"
+			(at 111.125 116.205 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "56a2d617-0b4f-42e0-982d-403de1216a49")
+		)
+		(pin "13"
+			(uuid "1b28809d-8a56-45f5-8f2f-82b1afd59973")
+		)
+		(pin "14"
+			(uuid "584637b3-0425-453a-8f8c-3ee4bfa36d72")
+		)
+		(pin "15"
+			(uuid "3a21d0fd-67f9-4358-b35f-b5a842d7f6c8")
+		)
+		(pin "16"
+			(uuid "5b9b9fe4-2e82-4654-99be-14d45472fd17")
+		)
+		(pin "3"
+			(uuid "d40d36f3-316f-4484-810e-0e98c024f832")
+		)
+		(pin "6"
+			(uuid "c86327be-1b33-4045-b006-2596c1ff9ce6")
+		)
+		(pin "7"
+			(uuid "16a8472b-d322-44d1-964e-bb701b191030")
+		)
+		(pin "9"
+			(uuid "2e928f79-f2ab-45e6-8204-8e557d7de07b")
+		)
+		(pin "10"
+			(uuid "d60ce038-ef22-4337-95da-7c46c2bf7f17")
+		)
+		(pin "1"
+			(uuid "5b8f9314-0c87-4b83-93c2-ac61045b7a41")
+		)
+		(pin "2"
+			(uuid "b7dc0af6-9356-490c-b204-45ec9fe20ec0")
+		)
+		(pin "5"
+			(uuid "db087a2c-47c4-410f-82fd-a8458a105dd4")
+		)
+		(pin "4"
+			(uuid "eb2bbf2e-7a3c-42ff-b9bf-36b5d8642876")
+		)
+		(pin "12"
+			(uuid "007ead9c-8698-4097-9ced-ef3785d9ef18")
+		)
+		(pin "11"
+			(uuid "754e31e2-af63-42fb-801a-d41bb787fbc1")
+		)
+		(instances
+			(project "PCB"
+				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
+					(reference "U?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 221.615 48.895 90)
 		(unit 1)
