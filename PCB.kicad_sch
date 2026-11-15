@@ -2381,7 +2381,7 @@
 	)
 	(text "D4"
 		(exclude_from_sim no)
-		(at 198.755 90.17 0)
+		(at 200.66 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2630,12 +2630,6 @@
 		(uuid "6797d3b4-c91f-4642-ac29-f004140591e4")
 	)
 	(junction
-		(at 210.82 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76ff831c-f109-4ee3-9568-5b724be6a546")
-	)
-	(junction
 		(at 210.82 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2756,16 +2750,6 @@
 			(type default)
 		)
 		(uuid "1541ed98-7246-4ad1-9f29-d77f859d6693")
-	)
-	(wire
-		(pts
-			(xy 210.82 86.36) (xy 210.82 88.265)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1579967a-a844-4c23-8b35-d2be64dee474")
 	)
 	(wire
 		(pts
@@ -3059,7 +3043,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 84.455) (xy 210.82 86.36)
+			(xy 210.82 84.455) (xy 210.82 88.265)
 		)
 		(stroke
 			(width 0)
@@ -3486,16 +3470,6 @@
 			(type default)
 		)
 		(uuid "def4302d-0c2b-44ed-8f50-8be01700c342")
-	)
-	(wire
-		(pts
-			(xy 201.93 86.36) (xy 210.82 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e09aaa0c-6438-4123-be9d-ca55b3535abe")
 	)
 	(wire
 		(pts
