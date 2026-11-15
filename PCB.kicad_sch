@@ -2341,7 +2341,7 @@
 	)
 	(text "A0"
 		(exclude_from_sim no)
-		(at 103.505 90.17 0)
+		(at 103.505 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
