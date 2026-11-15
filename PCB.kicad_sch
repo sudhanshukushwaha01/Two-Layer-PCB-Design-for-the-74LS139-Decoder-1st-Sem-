@@ -4553,7 +4553,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
 			(at 82.55 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4760,7 +4760,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
 			(at 133.35 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5318,7 +5318,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
 			(at 139.7 116.84 0)
 			(hide yes)
 			(show_name no)
