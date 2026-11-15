@@ -3135,7 +3135,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 85.09) (xy 165.1 85.09)
+			(xy 146.05 85.09) (xy 165.1 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3435,23 +3435,13 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 87.63) (xy 152.4 87.63)
+			(xy 146.05 87.63) (xy 152.4 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "da069b71-7087-49ac-8c38-132a1c7e3c73")
-	)
-	(wire
-		(pts
-			(xy 124.46 92.71) (xy 120.65 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db9ded80-1787-48f9-a7a8-71af1ec67724")
 	)
 	(wire
 		(pts
@@ -3485,7 +3475,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 85.09) (xy 124.46 85.09)
+			(xy 113.03 85.09) (xy 120.65 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3582,16 +3572,6 @@
 			(type default)
 		)
 		(uuid "f8281752-aa2a-4395-96cd-7a6d2401964c")
-	)
-	(wire
-		(pts
-			(xy 124.46 88.9) (xy 124.46 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9cb9142-d223-4ced-80ca-62388c8c5270")
 	)
 	(wire
 		(pts
@@ -4578,7 +4558,7 @@
 	(symbol
 		(lib_name "74LS139_1")
 		(lib_id "74xx:74LS139")
-		(at 137.16 90.17 0)
+		(at 133.35 90.17 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4589,7 +4569,7 @@
 		(dnp no)
 		(uuid "5f0a8c7d-3c06-4ae2-a358-fe9b73d8b3e0")
 		(property "Reference" "U1"
-			(at 137.16 100.33 0)
+			(at 133.35 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4600,7 +4580,7 @@
 			)
 		)
 		(property "Value" "74LS139"
-			(at 137.16 97.79 0)
+			(at 133.35 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4611,7 +4591,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 90.17 0)
+			(at 133.35 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4622,7 +4602,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74ls139a.pdf"
-			(at 137.16 90.17 0)
+			(at 133.35 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4633,7 +4613,7 @@
 			)
 		)
 		(property "Description" "Dual Decoder 1 of 4, Active low outputs"
-			(at 137.16 90.17 0)
+			(at 133.35 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
