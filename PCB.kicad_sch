@@ -2511,7 +2511,7 @@
 	)
 	(text "G1"
 		(exclude_from_sim no)
-		(at 105.41 85.09 0)
+		(at 102.87 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2745,6 +2745,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 82.55) (xy 120.65 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "148fa744-2e8f-46cd-ba80-c24701141f96")
+	)
+	(wire
+		(pts
 			(xy 177.8 133.35) (xy 209.55 133.35)
 		)
 		(stroke
@@ -2822,6 +2832,16 @@
 			(type default)
 		)
 		(uuid "2f4c698f-84f5-4c3b-8a00-457a0e9ae6a8")
+	)
+	(wire
+		(pts
+			(xy 101.6 82.55) (xy 101.6 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f90af85-de5e-4357-a134-8134dcbb83de")
 	)
 	(wire
 		(pts
@@ -3012,16 +3032,6 @@
 			(type default)
 		)
 		(uuid "55f12a3c-c45a-45ab-9c6d-81005140c370")
-	)
-	(wire
-		(pts
-			(xy 107.95 82.55) (xy 120.65 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59f7d532-5084-46b8-be76-dad5738d3d23")
 	)
 	(wire
 		(pts
