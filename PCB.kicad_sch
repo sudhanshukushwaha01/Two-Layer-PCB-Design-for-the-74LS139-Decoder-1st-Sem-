@@ -3755,7 +3755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0dea0d87-f97e-4809-a93c-61f1a8967060")
-		(property "Reference" "D?"
+		(property "Reference" "D4"
 			(at 167.3225 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3828,7 +3828,7 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "D?")
+					(reference "D4")
 					(unit 1)
 				)
 			)
