@@ -5702,6 +5702,7 @@
 	(symbol
 		(lib_id "Device:LED")
 		(at 187.96 127 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5709,10 +5710,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cf839bbc-431e-475c-bef6-17845056f57e")
 		(property "Reference" "D?"
-			(at 186.3725 120.65 0)
+			(at 186.3725 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5722,7 +5722,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 186.3725 123.19 0)
+			(at 187.325 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
