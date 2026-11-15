@@ -3317,7 +3317,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 116.84) (xy 120.65 116.84)
+			(xy 101.6 116.84) (xy 120.65 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3357,7 +3357,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 121.92) (xy 120.65 121.92)
+			(xy 101.6 121.92) (xy 120.65 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3747,7 +3747,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 119.38) (xy 123.19 119.38)
+			(xy 101.6 119.38) (xy 123.19 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5638,7 +5638,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 99.06 119.38 0)
+		(at 96.52 119.38 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5649,7 +5649,7 @@
 		(dnp no)
 		(uuid "b516741c-6ef7-4b98-9b66-b4d2bffa50b8")
 		(property "Reference" "J1"
-			(at 96.52 118.1099 0)
+			(at 93.98 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5660,7 +5660,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 96.52 120.6499 0)
+			(at 93.98 120.6499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5672,7 +5672,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 119.38 0)
+			(at 96.52 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5683,7 +5683,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 119.38 0)
+			(at 96.52 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5694,7 +5694,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 99.06 119.38 0)
+			(at 96.52 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
