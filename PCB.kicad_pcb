@@ -5906,13 +5906,5 @@
 		(net "Net-(D7-K)")
 		(uuid "44e52d8e-f5f4-4faf-895f-a83439b696f4")
 	)
-	(segment
-		(start 212.5 87)
-		(end 208 82.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D7-K)")
-		(uuid "daa93c97-19dd-40f0-8c92-577d30958095")
-	)
 	(embedded_fonts no)
 )
