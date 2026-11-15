@@ -2471,7 +2471,7 @@
 	)
 	(text "Y3"
 		(exclude_from_sim no)
-		(at 212.725 85.725 0)
+		(at 212.725 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2616,6 +2616,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d6bb5f3-6273-4b73-9d2d-f2d865ea4222")
+	)
+	(junction
+		(at 210.82 86.995)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65a2c81a-1f45-49b5-a36d-78573b7404d1")
 	)
 	(junction
 		(at 210.82 76.2)
@@ -2937,6 +2943,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 86.995) (xy 210.82 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bbd4e27-abd3-491c-8682-677401410436")
+	)
+	(wire
+		(pts
 			(xy 153.67 116.84) (xy 153.67 113.665)
 		)
 		(stroke
@@ -3147,7 +3163,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 82.55) (xy 210.82 88.9)
+			(xy 210.82 82.55) (xy 210.82 86.995)
 		)
 		(stroke
 			(width 0)
@@ -3294,6 +3310,16 @@
 			(type default)
 		)
 		(uuid "cff313ac-a4d9-4328-8621-02480012b50a")
+	)
+	(wire
+		(pts
+			(xy 215.9 86.995) (xy 210.82 86.995)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3704119-16e1-4b75-8fb2-5869fadfd0b5")
 	)
 	(wire
 		(pts
