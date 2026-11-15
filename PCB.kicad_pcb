@@ -6578,13 +6578,5 @@
 		(net "Net-(J2-Pin_2)")
 		(uuid "d13cf90a-677e-4b39-8510-0aa2864f516a")
 	)
-	(segment
-		(start 168.021321 65.4)
-		(end 161.48 65.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(J2-Pin_2)")
-		(uuid "d25279fa-727c-48a1-b888-56c590e9c311")
-	)
 	(embedded_fonts no)
 )
