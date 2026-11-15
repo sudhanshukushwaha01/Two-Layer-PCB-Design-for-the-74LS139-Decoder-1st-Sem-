@@ -2181,7 +2181,7 @@
 	)
 	(text "D5"
 		(exclude_from_sim no)
-		(at 185.42 105.41 0)
+		(at 175.895 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2501,7 +2501,7 @@
 	)
 	(text "R5"
 		(exclude_from_sim no)
-		(at 173.355 105.41 0)
+		(at 162.56 106.045 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2699,7 +2699,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.135 107.95) (xy 209.55 107.95)
+			(xy 179.07 107.95) (xy 209.55 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2779,7 +2779,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 107.95) (xy 183.515 107.95)
+			(xy 166.37 107.95) (xy 171.45 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3039,7 +3039,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 107.95) (xy 171.45 107.95)
+			(xy 152.4 107.95) (xy 158.75 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3049,7 +3049,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 114.3) (xy 183.515 114.3)
+			(xy 166.37 114.3) (xy 183.515 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3259,7 +3259,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 114.3) (xy 171.45 114.3)
+			(xy 153.67 114.3) (xy 158.75 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5378,7 +5378,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 175.26 114.3 270)
+		(at 162.56 114.3 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5389,7 +5389,7 @@
 		(fields_autoplaced yes)
 		(uuid "99f37e91-44c6-463f-9497-862891759939")
 		(property "Reference" "R4"
-			(at 175.26 107.95 90)
+			(at 162.56 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5400,7 +5400,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 175.26 110.49 90)
+			(at 162.56 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5411,7 +5411,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 112.522 90)
+			(at 162.56 112.522 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5422,7 +5422,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 114.3 0)
+			(at 162.56 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5433,7 +5433,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 175.26 114.3 0)
+			(at 162.56 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5809,7 +5809,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.325 107.95 0)
+		(at 175.26 107.95 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5821,7 +5821,7 @@
 		(fields_autoplaced yes)
 		(uuid "cfb60e8d-4709-4164-bc21-c14d479e3ba3")
 		(property "Reference" "D5"
-			(at 185.7375 113.665 0)
+			(at 173.6725 113.665 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5832,7 +5832,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 185.7375 111.125 0)
+			(at 173.6725 111.125 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5843,7 +5843,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.325 107.95 0)
+			(at 175.26 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5854,7 +5854,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.325 107.95 0)
+			(at 175.26 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5865,7 +5865,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.325 107.95 0)
+			(at 175.26 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5876,7 +5876,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 187.325 107.95 0)
+			(at 175.26 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6067,7 +6067,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 175.26 107.95 90)
+		(at 162.56 107.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6078,7 +6078,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb3f8c65-76a9-404a-a133-6f575346721d")
 		(property "Reference" "R1"
-			(at 175.26 102.235 90)
+			(at 162.56 102.235 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6089,7 +6089,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 175.26 104.775 90)
+			(at 162.56 104.775 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6100,7 +6100,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 109.728 90)
+			(at 162.56 109.728 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6111,7 +6111,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 107.95 0)
+			(at 162.56 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6122,7 +6122,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 175.26 107.95 0)
+			(at 162.56 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
