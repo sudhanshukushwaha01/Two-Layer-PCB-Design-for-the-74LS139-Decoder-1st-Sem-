@@ -2511,7 +2511,7 @@
 	)
 	(text "G1"
 		(exclude_from_sim no)
-		(at 107.315 85.725 0)
+		(at 105.41 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
