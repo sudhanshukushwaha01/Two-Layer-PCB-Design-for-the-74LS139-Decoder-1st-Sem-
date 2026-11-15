@@ -2331,7 +2331,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "751d27f5-6c53-4a91-a7fb-0e84496c327b")
-		(at 155.275 82.5 -90)
+		(at 149.04 81.5 -90)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J3"
