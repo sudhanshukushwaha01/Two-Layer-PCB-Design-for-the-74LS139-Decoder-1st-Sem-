@@ -2319,6 +2319,16 @@
 		)
 		(uuid "5883a646-b923-487c-9e0c-2898619245d6")
 	)
+	(text "D4"
+		(exclude_from_sim no)
+		(at 168.91 93.345 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5f8d220f-e640-462f-a30e-29b70e4cfa27")
+	)
 	(text "R2"
 		(exclude_from_sim no)
 		(at 184.785 80.645 0)
