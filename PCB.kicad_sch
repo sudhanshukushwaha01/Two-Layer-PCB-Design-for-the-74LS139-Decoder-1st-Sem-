@@ -3491,16 +3491,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.345 67.31) (xy 121.92 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caad4e95-72ed-45f9-ba01-b4de8320f531")
-	)
-	(wire
-		(pts
 			(xy 210.82 109.22) (xy 217.17 109.22)
 		)
 		(stroke
@@ -5646,7 +5636,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b945ff75-773c-42c6-a554-ce2f5eb3017e")
 		(property "Reference" "#PWR02"
 			(at 116.205 65.405 0)
@@ -5660,7 +5649,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 116.205 64.135 0)
+			(at 112.395 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
