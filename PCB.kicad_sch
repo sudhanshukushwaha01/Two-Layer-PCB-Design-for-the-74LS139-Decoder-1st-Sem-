@@ -2381,7 +2381,7 @@
 	)
 	(text "D4"
 		(exclude_from_sim no)
-		(at 200.66 92.71 0)
+		(at 199.39 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2600,6 +2600,12 @@
 		(uuid "4e6a3085-8f3a-4f81-b4fb-060159c8190e")
 	)
 	(junction
+		(at 210.82 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51de4473-5b2c-40ee-a4c3-961d76ff4440")
+	)
+	(junction
 		(at 210.82 88.265)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2634,6 +2640,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a54e382-2b7c-41f7-8f22-6c1795696d8d")
+	)
+	(junction
+		(at 210.82 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c3cd9fc-1fdb-43f4-81b9-198b5d2d9d03")
 	)
 	(junction
 		(at 210.82 84.455)
@@ -2803,6 +2815,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 95.25) (xy 210.82 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20bfca5a-4dbc-49ca-a895-4012c241c3c7")
+	)
+	(wire
+		(pts
 			(xy 210.82 84.455) (xy 217.17 84.455)
 		)
 		(stroke
@@ -2823,7 +2845,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 88.265) (xy 210.82 101.6)
+			(xy 210.82 88.265) (xy 210.82 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2890,6 +2912,16 @@
 			(type default)
 		)
 		(uuid "3f3f983f-37a0-4b0b-a0e8-8afd8ae064bc")
+	)
+	(wire
+		(pts
+			(xy 203.2 95.25) (xy 210.82 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ff95255-55bf-43d4-be5a-dadd1c8d3eb3")
 	)
 	(wire
 		(pts
@@ -3233,6 +3265,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 88.9) (xy 210.82 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a670d0de-a0d9-495c-a59a-82500d4f1b4b")
+	)
+	(wire
+		(pts
 			(xy 210.82 79.375) (xy 217.17 79.375)
 		)
 		(stroke
@@ -3570,6 +3612,16 @@
 			(type default)
 		)
 		(uuid "f9cb9142-d223-4ced-80ca-62388c8c5270")
+	)
+	(wire
+		(pts
+			(xy 210.82 88.9) (xy 210.82 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe860029-7e06-46cf-92f3-478cf8419811")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
