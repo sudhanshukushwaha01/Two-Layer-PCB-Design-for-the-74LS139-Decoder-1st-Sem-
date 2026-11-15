@@ -3944,7 +3944,7 @@
 	(footprint "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "ba097898-3990-4bc5-9f0f-ea00556284db")
-		(at 179 43 -90)
+		(at 178.5 52.88 -90)
 		(descr "4-pin CPU fan Through hole pin header, e.g. for Wieson part number 2366C888-007 Molex 47053-1000, Foxconn HF27040-M1, Tyco 1470947-1 or equivalent, see http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf")
 		(tags "pin header 4-pin CPU fan")
 		(property "Reference" "J4"
@@ -4955,7 +4955,7 @@
 	(footprint "Package_DIP:DIP-16_W7.62mm"
 		(layer "F.Cu")
 		(uuid "dbf7ea8a-3a9b-4e33-9d6a-9e04bcdbcafc")
-		(at 172.89 55.695 -90)
+		(at 174.04 66.38 -90)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U1"
@@ -5168,7 +5168,7 @@
 			)
 		)
 		(point
-			(at 164 59.505)
+			(at 165.15 70.19)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "6ade2b41-af1a-4022-a6a9-1e37e27440d4")
@@ -5366,7 +5366,7 @@
 	(footprint "Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "e3cb1113-412f-4d07-95ea-f01e5e58602f")
-		(at 179 57.5 -90)
+		(at 180.5 68 -90)
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=3.0*1.6mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 3.0mm width 1.6mm Capacitor")
 		(property "Reference" "C1"
