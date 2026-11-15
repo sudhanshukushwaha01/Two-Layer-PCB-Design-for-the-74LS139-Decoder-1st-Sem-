@@ -6066,13 +6066,5 @@
 		(net "GND")
 		(uuid "d801c2f9-15fc-4cf8-8a91-1e68fcc362c8")
 	)
-	(segment
-		(start 148.5 55)
-		(end 149 55)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(J1-Pin_1)")
-		(uuid "d858851b-d894-4cc9-aa69-f875201f34d4")
-	)
 	(embedded_fonts no)
 )
