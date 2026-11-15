@@ -2321,7 +2321,7 @@
 	)
 	(text "R2"
 		(exclude_from_sim no)
-		(at 184.785 79.375 0)
+		(at 184.785 80.645 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3092,16 +3092,6 @@
 			(type default)
 		)
 		(uuid "68a599bd-b513-4cbd-9365-4b2301d736ee")
-	)
-	(wire
-		(pts
-			(xy 194.945 92.71) (xy 189.23 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a0b3193-fd6f-4145-afa5-7656f0846e0b")
 	)
 	(wire
 		(pts
