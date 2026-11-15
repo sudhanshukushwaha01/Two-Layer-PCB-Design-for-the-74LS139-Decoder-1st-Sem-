@@ -2569,6 +2569,16 @@
 		)
 		(uuid "cdc42801-e2b1-4df4-8c2e-62cef33945cc")
 	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 181.61 125.095 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d2ca849f-4a04-4a29-add8-21327b861df6")
+	)
 	(text "R5"
 		(exclude_from_sim no)
 		(at 162.56 106.045 0)
