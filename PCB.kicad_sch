@@ -2491,7 +2491,7 @@
 	)
 	(text "D3"
 		(exclude_from_sim no)
-		(at 198.12 84.455 0)
+		(at 200.025 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4825,7 +4825,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 198.12 86.36 0)
+		(at 200.025 88.9 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4837,7 +4837,7 @@
 		(fields_autoplaced yes)
 		(uuid "68525634-4f9c-4991-a0f9-6848523acf33")
 		(property "Reference" "D6"
-			(at 196.5325 92.71 0)
+			(at 198.4375 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4848,7 +4848,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 196.5325 90.17 0)
+			(at 198.4375 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4859,7 +4859,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 86.36 0)
+			(at 200.025 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4870,7 +4870,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 86.36 0)
+			(at 200.025 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4881,7 +4881,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 198.12 86.36 0)
+			(at 200.025 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4892,7 +4892,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 198.12 86.36 0)
+			(at 200.025 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
