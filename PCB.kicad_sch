@@ -2229,6 +2229,16 @@
 		)
 		(uuid "3067e90a-53c3-4861-901d-b880815092cf")
 	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 179.07 80.645 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "31545208-f17a-46e2-84fa-fd899257e988")
+	)
 	(text "Decoder-2\nOutputs"
 		(exclude_from_sim no)
 		(at 216.535 102.235 0)
@@ -2358,6 +2368,16 @@
 			)
 		)
 		(uuid "772aa5bf-0bd9-4ea2-9c2b-fdd6669967dd")
+	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 179.705 73.025 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7855f61d-2978-4ab2-8456-7cc9e514daab")
 	)
 	(text "D6"
 		(exclude_from_sim no)
