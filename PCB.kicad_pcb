@@ -5771,14 +5771,6 @@
 		(uuid "2100f07a-10f8-4428-9214-52798f6f4a73")
 	)
 	(segment
-		(start 181.99 71.5)
-		(end 181.99 71.85)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1A-O1)")
-		(uuid "25b53b11-c6f0-4dba-adec-875ea576fcd5")
-	)
-	(segment
 		(start 162.5 61)
 		(end 171.5 61)
 		(width 0.2)
