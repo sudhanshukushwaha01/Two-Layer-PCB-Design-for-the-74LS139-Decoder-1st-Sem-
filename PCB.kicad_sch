@@ -3355,7 +3355,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 82.55) (xy 194.31 82.55)
+			(xy 166.37 82.55) (xy 194.31 82.55)
 		)
 		(stroke
 			(width 0)
@@ -4171,7 +4171,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 179.07 82.55 90)
+		(at 162.56 82.55 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4182,7 +4182,7 @@
 		(fields_autoplaced yes)
 		(uuid "48404684-c48f-4439-9a83-6ac93fa6c98a")
 		(property "Reference" "R6"
-			(at 179.07 76.835 90)
+			(at 162.56 76.835 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4193,7 +4193,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 179.07 79.375 90)
+			(at 162.56 79.375 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4204,7 +4204,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 84.328 90)
+			(at 162.56 84.328 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4215,7 +4215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 82.55 0)
+			(at 162.56 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4226,7 +4226,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 179.07 82.55 0)
+			(at 162.56 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
