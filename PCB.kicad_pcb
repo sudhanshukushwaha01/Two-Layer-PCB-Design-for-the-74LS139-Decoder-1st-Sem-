@@ -6363,14 +6363,6 @@
 		(uuid "f046e7f2-8cb8-454e-8016-e159c89010df")
 	)
 	(segment
-		(start 187.9 65.94)
-		(end 192 70.04)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "f1d548f3-6da6-40b6-8d62-2dffeb1bd287")
-	)
-	(segment
 		(start 215.5 78.765)
 		(end 212.5 81.765)
 		(width 0.2)
