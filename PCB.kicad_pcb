@@ -5771,14 +5771,6 @@
 		(uuid "2100f07a-10f8-4428-9214-52798f6f4a73")
 	)
 	(segment
-		(start 169.5 64.5)
-		(end 170.4 65.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1A-O1)")
-		(uuid "308d7183-da2f-4adf-b8b9-0ddb3797858e")
-	)
-	(segment
 		(start 166.5 64.5)
 		(end 169.5 64.5)
 		(width 0.2)
@@ -5833,14 +5825,6 @@
 		(layer "F.Cu")
 		(net "Net-(U1A-O1)")
 		(uuid "843498a5-cf4e-48b8-b145-3c19425edd92")
-	)
-	(segment
-		(start 171 65.4)
-		(end 170.4 65.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1A-O1)")
-		(uuid "853b2c7d-491a-426b-8d29-1da817066ff0")
 	)
 	(segment
 		(start 161.08 62.42)
