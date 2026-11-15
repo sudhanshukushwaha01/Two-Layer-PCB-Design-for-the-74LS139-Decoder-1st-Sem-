@@ -3189,16 +3189,6 @@
 	)
 	(wire
 		(pts
-			(xy 112.395 54.61) (xy 114.3 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "946ae090-6b70-473e-9bfa-0ce71c0cc5aa")
-	)
-	(wire
-		(pts
 			(xy 222.25 110.49) (xy 215.9 110.49)
 		)
 		(stroke
@@ -3536,16 +3526,6 @@
 			(type default)
 		)
 		(uuid "dc6e20a4-535b-4515-b4a2-7c8adc575a0a")
-	)
-	(wire
-		(pts
-			(xy 112.395 57.15) (xy 114.3 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc7e6032-658e-4a94-ac1a-e45196eadc27")
 	)
 	(wire
 		(pts
@@ -4172,7 +4152,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 107.315 54.61 0)
+		(at 109.22 54.61 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4184,7 +4164,7 @@
 		(fields_autoplaced yes)
 		(uuid "449d6f48-66b1-41ec-a6e7-47ff3e281154")
 		(property "Reference" "J3"
-			(at 107.315 48.26 0)
+			(at 109.22 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,7 +4175,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 107.315 50.8 0)
+			(at 109.22 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4206,7 +4186,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.315 54.61 0)
+			(at 109.22 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4217,7 +4197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.315 54.61 0)
+			(at 109.22 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4228,7 +4208,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 107.315 54.61 0)
+			(at 109.22 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
