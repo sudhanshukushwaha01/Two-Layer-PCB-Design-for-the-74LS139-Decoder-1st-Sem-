@@ -2331,13 +2331,13 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "751d27f5-6c53-4a91-a7fb-0e84496c327b")
-		(at 117.04 82 -90)
+		(at 135.775 67.5 -90)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J3"
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
-			(uuid "53944fb4-8ffa-4c94-958a-b1b10de2b8cb")
+			(uuid "07557c24-3ae6-4adb-9b72-ce983beb2f34")
 			(effects
 				(font
 					(size 1 1)
@@ -2348,7 +2348,7 @@
 		(property "Value" "Conn_01x02"
 			(at 0 4.92 90)
 			(layer "F.Fab")
-			(uuid "e1795e3f-e6dd-4627-9b2c-e63bcd5df9ad")
+			(uuid "3e22c4f2-30a3-4c17-ae3a-f5041e392396")
 			(effects
 				(font
 					(size 1 1)
@@ -2360,7 +2360,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ae473bb8-c3f1-4e68-aacc-dbfb31b55851")
+			(uuid "84ebee7c-5b21-4c03-8c0b-4abaeed40284")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2371,7 +2371,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "775360e8-1d79-4268-97f8-71d8a815326b")
+			(uuid "d40b93a3-11c2-477d-b3bb-6e8e5aba69c2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5827,6 +5827,14 @@
 		(uuid "234c939b-21d5-4342-b5d1-ebe3f64497ed")
 	)
 	(segment
+		(start 134.5 74.5)
+		(end 130.62 74.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "268fb4db-027c-4317-b67f-bc22de9b60f0")
+	)
+	(segment
 		(start 210 62.5)
 		(end 207.96 60.46)
 		(width 0.2)
@@ -5843,6 +5851,14 @@
 		(uuid "3a4e2269-9275-4ff4-abf2-963f2c481c60")
 	)
 	(segment
+		(start 157.424365 62.44)
+		(end 140.04 79.824365)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "3b341c81-752f-4e4b-abd5-bcbc271ca14f")
+	)
+	(segment
 		(start 210 62.5)
 		(end 211.5 62.5)
 		(width 0.2)
@@ -5857,6 +5873,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "486cb1f2-a6a6-4a6f-b81e-7ca003785398")
+	)
+	(segment
+		(start 140.04 79.824365)
+		(end 140.04 84)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "49c2c2db-89c5-4dec-b5ff-07dec93da535")
 	)
 	(segment
 		(start 158.335635 62.44)
@@ -6035,6 +6059,14 @@
 		(uuid "98c0feb8-5c5b-4bd4-a76d-95f4f107d4b7")
 	)
 	(segment
+		(start 139.824365 79.824365)
+		(end 134.5 74.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "ac0bc961-6b06-4a58-91db-6f224945e1e3")
+	)
+	(segment
 		(start 165.5 58.46)
 		(end 166.46 57.5)
 		(width 0.2)
@@ -6185,6 +6217,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "fa1f1ccd-d253-46e9-82d3-423ee84a7486")
+	)
+	(segment
+		(start 140.04 79.824365)
+		(end 139.824365 79.824365)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "fc86d6e1-b90c-40e8-9525-9837d41c5ca3")
 	)
 	(segment
 		(start 222.5 75)
