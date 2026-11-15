@@ -2331,13 +2331,13 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "751d27f5-6c53-4a91-a7fb-0e84496c327b")
-		(at 135.775 67.5 -90)
+		(at 140.04 84 -90)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J3"
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
-			(uuid "07557c24-3ae6-4adb-9b72-ce983beb2f34")
+			(uuid "2f62f42b-af3c-4060-aeff-405d369ec8de")
 			(effects
 				(font
 					(size 1 1)
@@ -2348,7 +2348,7 @@
 		(property "Value" "Conn_01x02"
 			(at 0 4.92 90)
 			(layer "F.Fab")
-			(uuid "3e22c4f2-30a3-4c17-ae3a-f5041e392396")
+			(uuid "d724bf45-0c76-409e-a541-5def97861b50")
 			(effects
 				(font
 					(size 1 1)
@@ -2360,7 +2360,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84ebee7c-5b21-4c03-8c0b-4abaeed40284")
+			(uuid "4a1e7a11-039c-4b79-8ab8-71c195e7ef51")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2371,7 +2371,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d40b93a3-11c2-477d-b3bb-6e8e5aba69c2")
+			(uuid "e2217cdb-72ea-42c0-9ea9-284ba14d4403")
 			(effects
 				(font
 					(size 1.27 1.27)
