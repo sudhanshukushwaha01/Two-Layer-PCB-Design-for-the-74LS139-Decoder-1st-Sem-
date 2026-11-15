@@ -5225,7 +5225,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D5.0mm"
 			(at 175.26 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6307,7 +6307,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D5.0mm"
 			(at 175.26 76.2 0)
 			(hide yes)
 			(show_name no)
