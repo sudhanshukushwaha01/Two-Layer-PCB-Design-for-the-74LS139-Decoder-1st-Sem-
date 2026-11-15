@@ -2481,7 +2481,7 @@
 	)
 	(text "R3"
 		(exclude_from_sim no)
-		(at 185.42 86.995 0)
+		(at 168.91 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
