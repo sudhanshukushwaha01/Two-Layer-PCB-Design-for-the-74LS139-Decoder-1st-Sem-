@@ -2411,7 +2411,7 @@
 	)
 	(text "Y1"
 		(exclude_from_sim no)
-		(at 213.995 80.645 0)
+		(at 213.36 79.375 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2804,6 +2804,16 @@
 			(type default)
 		)
 		(uuid "281e1f7a-ab70-4ac1-8315-3ed567928ad1")
+	)
+	(wire
+		(pts
+			(xy 215.9 79.375) (xy 215.9 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2843ca72-f924-4bc6-89a2-7200175f0a95")
 	)
 	(wire
 		(pts
@@ -3304,6 +3314,16 @@
 			(type default)
 		)
 		(uuid "cff313ac-a4d9-4328-8621-02480012b50a")
+	)
+	(wire
+		(pts
+			(xy 215.9 76.2) (xy 210.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0ad3049-1000-4172-8c6f-05445fa71289")
 	)
 	(wire
 		(pts
