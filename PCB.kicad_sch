@@ -2672,6 +2672,12 @@
 		(uuid "b6a76257-d7df-468c-957a-35c904c48441")
 	)
 	(junction
+		(at 133.35 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c304d060-68f0-4dc3-aca1-723cf243491a")
+	)
+	(junction
 		(at 210.82 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3425,6 +3431,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 53.34) (xy 146.05 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf4d4b06-0b01-4198-a4c1-e689e75e78e2")
+	)
+	(wire
+		(pts
 			(xy 180.975 88.9) (xy 170.815 88.9)
 		)
 		(stroke
@@ -3655,7 +3671,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 53.34) (xy 146.05 53.34)
+			(xy 121.92 53.34) (xy 133.35 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4752,7 +4768,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 132.08 60.325 0)
+		(at 133.35 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4762,7 +4778,7 @@
 		(dnp no)
 		(uuid "60586959-4a71-452c-8ad6-76aae94a96b6")
 		(property "Reference" "C1"
-			(at 135.255 59.0549 0)
+			(at 136.525 55.8799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4774,7 +4790,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 135.255 60.325 0)
+			(at 136.525 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4786,7 +4802,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.0452 64.135 0)
+			(at 134.3152 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4797,7 +4813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 60.325 0)
+			(at 133.35 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4808,7 +4824,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 132.08 60.325 0)
+			(at 133.35 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
