@@ -5820,7 +5820,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfb60e8d-4709-4164-bc21-c14d479e3ba3")
-		(property "Reference" "D1"
+		(property "Reference" "D5"
 			(at 185.7375 113.665 0)
 			(hide yes)
 			(show_name no)
@@ -5895,7 +5895,7 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "D1")
+					(reference "D5")
 					(unit 1)
 				)
 			)
