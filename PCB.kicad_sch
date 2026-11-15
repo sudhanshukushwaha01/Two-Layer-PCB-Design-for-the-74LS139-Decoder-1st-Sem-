@@ -2191,7 +2191,7 @@
 	)
 	(text "Y2"
 		(exclude_from_sim no)
-		(at 215.9 106.045 0)
+		(at 212.725 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2331,7 +2331,7 @@
 	)
 	(text "Y1"
 		(exclude_from_sim no)
-		(at 215.9 103.505 0)
+		(at 212.725 102.235 0)
 		(effects
 			(font
 				(size 1.27 1.27)
