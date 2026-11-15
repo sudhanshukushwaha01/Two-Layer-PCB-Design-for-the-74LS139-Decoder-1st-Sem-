@@ -5987,7 +5987,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dbef112c-15d5-411a-9c40-c4b6e98936d3")
 		(property "Reference" "D?"
 			(at 168.91 88.9 0)
@@ -6001,7 +6000,8 @@
 			)
 		)
 		(property "Value" "D"
-			(at 168.91 91.44 0)
+			(at 169.545 92.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
