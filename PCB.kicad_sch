@@ -3736,7 +3736,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19affb39-b7cf-4707-a99a-d049424390c4")
-		(property "Reference" "D3"
+		(property "Reference" "D7"
 			(at 185.7375 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -3811,7 +3811,7 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "D3")
+					(reference "D7")
 					(unit 1)
 				)
 			)
