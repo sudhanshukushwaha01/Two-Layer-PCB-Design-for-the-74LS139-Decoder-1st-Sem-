@@ -2481,7 +2481,7 @@
 	)
 	(text "R3"
 		(exclude_from_sim no)
-		(at 184.785 84.455 0)
+		(at 185.42 86.995 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2885,7 +2885,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 82.55) (xy 182.245 82.55)
+			(xy 171.45 82.55) (xy 181.61 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3355,7 +3355,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.865 82.55) (xy 194.31 82.55)
+			(xy 189.23 82.55) (xy 194.31 82.55)
 		)
 		(stroke
 			(width 0)
@@ -4241,7 +4241,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 186.055 82.55 90)
+		(at 185.42 82.55 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4252,7 +4252,7 @@
 		(fields_autoplaced yes)
 		(uuid "48404684-c48f-4439-9a83-6ac93fa6c98a")
 		(property "Reference" "R6"
-			(at 186.055 76.835 90)
+			(at 185.42 76.835 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4263,7 +4263,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 186.055 79.375 90)
+			(at 185.42 79.375 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4274,7 +4274,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.055 84.328 90)
+			(at 185.42 84.328 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4285,7 +4285,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.055 82.55 0)
+			(at 185.42 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4296,7 +4296,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 186.055 82.55 0)
+			(at 185.42 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
