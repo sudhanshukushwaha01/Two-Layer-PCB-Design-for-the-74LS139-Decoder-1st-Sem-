@@ -2741,6 +2741,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 63.5) (xy 121.92 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ecff03b-35cf-4a7a-862d-a948d6cbc943")
+	)
+	(wire
+		(pts
 			(xy 188.595 107.95) (xy 210.82 107.95)
 		)
 		(stroke
@@ -2998,16 +3008,6 @@
 			(type default)
 		)
 		(uuid "4cc9e432-bd80-498e-b162-51370e71e9df")
-	)
-	(wire
-		(pts
-			(xy 100.965 63.5) (xy 121.92 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5246d292-7526-4f5b-a212-eed190794463")
 	)
 	(wire
 		(pts
@@ -4447,7 +4447,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS139")
-		(at 82.55 80.01 0)
+		(at 82.55 76.2 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4458,7 +4458,7 @@
 		(fields_autoplaced yes)
 		(uuid "590de755-72c9-4c52-91df-c138316084b9")
 		(property "Reference" "U1"
-			(at 82.55 70.485 0)
+			(at 82.55 66.675 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4469,7 +4469,7 @@
 			)
 		)
 		(property "Value" "74LS139"
-			(at 82.55 73.025 0)
+			(at 82.55 69.215 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4480,7 +4480,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 80.01 0)
+			(at 82.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4491,7 +4491,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74ls139a.pdf"
-			(at 82.55 80.01 0)
+			(at 82.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4502,7 +4502,7 @@
 			)
 		)
 		(property "Description" "Dual Decoder 1 of 4, Active low outputs"
-			(at 82.55 80.01 0)
+			(at 82.55 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
