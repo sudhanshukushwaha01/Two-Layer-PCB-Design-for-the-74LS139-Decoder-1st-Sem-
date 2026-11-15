@@ -2377,6 +2377,16 @@
 		)
 		(uuid "0cd0aba3-24b1-4112-bd7a-50845058319b")
 	)
+	(text "D4"
+		(exclude_from_sim no)
+		(at 168.91 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1029f54f-d111-4d1d-af4a-bb57af7ef479")
+	)
 	(text "Y2"
 		(exclude_from_sim no)
 		(at 212.725 105.41 0)
@@ -6028,7 +6038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbef112c-15d5-411a-9c40-c4b6e98936d3")
-		(property "Reference" "D?"
+		(property "Reference" "D4"
 			(at 168.91 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6114,7 +6124,7 @@
 		(instances
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
-					(reference "D?")
+					(reference "D4")
 					(unit 1)
 				)
 			)
