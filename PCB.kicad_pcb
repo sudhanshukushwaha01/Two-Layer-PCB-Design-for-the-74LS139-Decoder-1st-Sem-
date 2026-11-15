@@ -6419,28 +6419,12 @@
 		(uuid "1bb00703-d0a6-45d1-8c5a-c3a0e2844129")
 	)
 	(segment
-		(start 169.927628 67.072372)
-		(end 169.355256 66.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(J2-Pin_2)")
-		(uuid "4ca4360c-0b5b-429c-8c9a-ff577caccbc6")
-	)
-	(segment
 		(start 178.6 72.494365)
 		(end 178.6 70.294365)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(J2-Pin_2)")
 		(uuid "592d335c-2db5-44f1-ac1a-03d7845f7e41")
-	)
-	(segment
-		(start 172.505256 69.65)
-		(end 169.927628 67.072372)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(J2-Pin_2)")
-		(uuid "61ece44a-d174-4be6-a347-b6bd5d7c3c01")
 	)
 	(segment
 		(start 147.35 61.515)
