@@ -2199,6 +2199,16 @@
 		)
 		(uuid "1c312cad-7fd1-496b-ac1c-49a9b54727b9")
 	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 186.055 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1c6997ce-26be-402e-90ce-d8429cdec51c")
+	)
 	(text "J1\nPower In"
 		(exclude_from_sim no)
 		(at 107.315 48.26 0)
@@ -2208,6 +2218,16 @@
 			)
 		)
 		(uuid "212a98aa-7d14-4486-af11-7914eb32bd70")
+	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 181.61 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "27104225-40ce-4c0d-ad0a-1a00e5e1ce15")
 	)
 	(text "R8"
 		(exclude_from_sim no)
@@ -2289,6 +2309,16 @@
 		)
 		(uuid "41f3fee5-30ac-4eae-b5a5-3cc80d833cc5")
 	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 181.61 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "426f9644-fb52-4050-baf8-c9b9d09a9609")
+	)
 	(text "D2"
 		(exclude_from_sim no)
 		(at 175.895 80.645 0)
@@ -2358,6 +2388,16 @@
 			)
 		)
 		(uuid "6c2d8c81-a857-4c36-b42a-0379e329ccd8")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 180.975 125.095 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "70e6f152-0925-4c05-8954-d95e0d87d6bf")
 	)
 	(text "A0"
 		(exclude_from_sim no)
@@ -2448,6 +2488,16 @@
 			)
 		)
 		(uuid "b113cdc9-09dc-483b-bb47-1a9352102a8b")
+	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 179.705 106.045 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c0021f31-6dbb-4a62-9424-48d68617cc00")
 	)
 	(text "C1"
 		(exclude_from_sim no)
@@ -2588,6 +2638,16 @@
 			)
 		)
 		(uuid "f6576b9b-d717-4d18-88e3-ccf24f75304f")
+	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 173.99 93.345 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ff552f09-696a-4788-968e-beb34dae6e3f")
 	)
 	(junction
 		(at 190.5 114.3)
