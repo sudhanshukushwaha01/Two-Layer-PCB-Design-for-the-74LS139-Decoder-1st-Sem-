@@ -2211,7 +2211,7 @@
 	)
 	(text "R8"
 		(exclude_from_sim no)
-		(at 173.355 124.46 0)
+		(at 162.56 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2521,7 +2521,7 @@
 	)
 	(text "D8"
 		(exclude_from_sim no)
-		(at 187.325 124.46 0)
+		(at 175.26 125.095 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2709,7 +2709,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 127) (xy 209.55 127)
+			(xy 179.07 127) (xy 209.55 127)
 		)
 		(stroke
 			(width 0)
@@ -2769,7 +2769,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 127) (xy 184.15 127)
+			(xy 166.37 127) (xy 171.45 127)
 		)
 		(stroke
 			(width 0)
@@ -3349,7 +3349,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 127) (xy 170.18 127)
+			(xy 152.4 127) (xy 158.75 127)
 		)
 		(stroke
 			(width 0)
@@ -4809,7 +4809,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 173.99 127 90)
+		(at 162.56 127 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4820,7 +4820,7 @@
 		(fields_autoplaced yes)
 		(uuid "683e97c8-4491-4e48-a27b-9c396f85b031")
 		(property "Reference" "R3"
-			(at 173.99 121.285 90)
+			(at 162.56 121.285 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4831,7 +4831,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 173.99 123.825 90)
+			(at 162.56 123.825 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4842,7 +4842,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 128.778 90)
+			(at 162.56 128.778 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4853,7 +4853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 127 0)
+			(at 162.56 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4864,7 +4864,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 173.99 127 0)
+			(at 162.56 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5717,7 +5717,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 127 0)
+		(at 175.26 127 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5728,7 +5728,7 @@
 		(dnp no)
 		(uuid "cf839bbc-431e-475c-bef6-17845056f57e")
 		(property "Reference" "D8"
-			(at 187.325 131.445 0)
+			(at 174.625 131.445 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5739,7 +5739,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 187.325 129.54 0)
+			(at 174.625 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5749,7 +5749,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 127 0)
+			(at 175.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +5760,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 127 0)
+			(at 175.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5771,7 +5771,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 127 0)
+			(at 175.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5782,7 +5782,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 187.96 127 0)
+			(at 175.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
