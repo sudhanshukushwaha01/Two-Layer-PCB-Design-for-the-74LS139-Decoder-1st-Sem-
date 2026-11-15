@@ -4955,7 +4955,7 @@
 	(footprint "Package_DIP:DIP-16_W7.62mm"
 		(layer "F.Cu")
 		(uuid "dbf7ea8a-3a9b-4e33-9d6a-9e04bcdbcafc")
-		(at 174.015 60.195 -90)
+		(at 172.89 55.695 -90)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U1"
@@ -5168,7 +5168,7 @@
 			)
 		)
 		(point
-			(at 165.125 64.005)
+			(at 164 59.505)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "6ade2b41-af1a-4022-a6a9-1e37e27440d4")
