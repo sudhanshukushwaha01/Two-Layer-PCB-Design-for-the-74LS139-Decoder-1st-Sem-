@@ -2683,12 +2683,6 @@
 		(color 0 0 0 0)
 		(uuid "f5f04971-de01-47d6-8481-ba464fbc5032")
 	)
-	(junction
-		(at 210.82 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f6473b57-382e-452a-8cbd-dc024c20ca09")
-	)
 	(wire
 		(pts
 			(xy 177.165 119.38) (xy 181.61 119.38)
@@ -3111,16 +3105,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 82.55) (xy 210.82 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a31e91d-754f-4117-900a-be252cc45278")
-	)
-	(wire
-		(pts
 			(xy 210.82 88.265) (xy 210.82 92.075)
 		)
 		(stroke
@@ -3148,16 +3132,6 @@
 			(type default)
 		)
 		(uuid "724d5ec2-204d-433b-a173-ba2bf2546379")
-	)
-	(wire
-		(pts
-			(xy 210.82 79.375) (xy 210.82 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72e652b5-698b-4d5f-9caa-2860c908eab4")
 	)
 	(wire
 		(pts
@@ -3471,7 +3445,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 81.28) (xy 210.82 82.55)
+			(xy 210.82 79.375) (xy 210.82 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5092,6 +5066,99 @@
 			(project "PCB"
 				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 198.12 82.55 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7fe4c45f-c275-47a8-8722-6d5fe92197d7")
+		(property "Reference" "D5"
+			(at 196.5325 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 198.12 85.725 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 198.12 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 198.12 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ce8d30c8-ef5d-4be5-8fad-a4279cce087f")
+		)
+		(pin "1"
+			(uuid "4f9fd57c-2142-47b1-aa2c-1f6647721742")
+		)
+		(instances
+			(project "PCB"
+				(path "/06f02dea-bf12-43de-8ffc-03728ea05a55"
+					(reference "D5")
 					(unit 1)
 				)
 			)
