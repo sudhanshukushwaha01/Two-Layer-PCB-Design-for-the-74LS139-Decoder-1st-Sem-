@@ -2879,7 +2879,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 136.525) (xy 177.8 133.35)
+			(xy 177.8 139.7) (xy 177.8 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3898,7 +3898,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 177.8 136.525 0)
+		(at 177.8 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3909,7 +3909,7 @@
 		(fields_autoplaced yes)
 		(uuid "2fece631-9eed-4c80-9e0b-c0a53eb67a49")
 		(property "Reference" "#PWR04"
-			(at 177.8 142.875 0)
+			(at 177.8 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3920,7 +3920,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 177.8 140.97 0)
+			(at 177.8 144.145 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3930,7 +3930,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 136.525 0)
+			(at 177.8 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3941,7 +3941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 136.525 0)
+			(at 177.8 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3952,7 +3952,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 136.525 0)
+			(at 177.8 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
