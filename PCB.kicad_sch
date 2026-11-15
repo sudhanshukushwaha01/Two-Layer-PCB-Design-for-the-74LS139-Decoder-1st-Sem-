@@ -2229,16 +2229,6 @@
 		)
 		(uuid "3067e90a-53c3-4861-901d-b880815092cf")
 	)
-	(text "Decoder-2\nOutputs"
-		(exclude_from_sim no)
-		(at 223.52 97.155 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "34200bdd-11fa-4391-b57c-6785bf21bd1a")
-	)
 	(text "R1"
 		(exclude_from_sim no)
 		(at 183.515 73.025 0)
@@ -3217,7 +3207,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 106.68) (xy 217.17 106.68)
+			(xy 210.82 106.68) (xy 217.17 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3357,7 +3347,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 109.22) (xy 217.17 109.22)
+			(xy 210.82 109.22) (xy 217.17 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3387,7 +3377,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 101.6) (xy 210.82 101.6)
+			(xy 217.17 102.87) (xy 210.82 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3497,7 +3487,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 104.14) (xy 217.17 104.14)
+			(xy 210.82 104.14) (xy 217.17 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3787,7 +3777,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 222.25 104.14 0)
+		(at 222.25 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3798,7 +3788,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c0395cf-3810-469d-9c5c-24e80c60c1de")
 		(property "Reference" "J5"
-			(at 225.425 105.4099 0)
+			(at 225.425 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3809,7 +3799,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 225.425 106.6799 0)
+			(at 225.425 107.9499 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3821,7 +3811,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 104.14 0)
+			(at 222.25 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3832,7 +3822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 104.14 0)
+			(at 222.25 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3843,7 +3833,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 222.25 104.14 0)
+			(at 222.25 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
