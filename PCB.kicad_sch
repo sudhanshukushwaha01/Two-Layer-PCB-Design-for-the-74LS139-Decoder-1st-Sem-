@@ -5712,7 +5712,8 @@
 		(dnp no)
 		(uuid "cf839bbc-431e-475c-bef6-17845056f57e")
 		(property "Reference" "D?"
-			(at 186.3725 133.35 0)
+			(at 187.325 131.445 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
