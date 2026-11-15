@@ -2409,7 +2409,7 @@
 	)
 	(text "A1"
 		(exclude_from_sim no)
-		(at 106.68 118.745 0)
+		(at 102.235 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2489,7 +2489,7 @@
 	)
 	(text "A0"
 		(exclude_from_sim no)
-		(at 106.68 121.285 0)
+		(at 102.235 121.285 0)
 		(effects
 			(font
 				(size 1.27 1.27)
