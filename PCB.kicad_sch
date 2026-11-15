@@ -2231,7 +2231,7 @@
 	)
 	(text "LED"
 		(exclude_from_sim no)
-		(at 179.07 80.645 0)
+		(at 179.705 80.645 0)
 		(effects
 			(font
 				(size 1.27 1.27)
