@@ -2807,7 +2807,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 79.375) (xy 215.9 76.2)
+			(xy 219.075 78.74) (xy 215.9 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2817,7 +2817,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 81.915) (xy 215.9 82.55)
+			(xy 219.075 81.28) (xy 215.9 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2867,7 +2867,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 86.995) (xy 215.9 95.25)
+			(xy 219.075 86.36) (xy 215.9 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3924,7 +3924,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 220.98 81.915 0)
+		(at 224.155 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3934,7 +3934,7 @@
 		(dnp no)
 		(uuid "3dcae415-a8c1-4dde-9268-470aa5402c72")
 		(property "Reference" "J4"
-			(at 220.345 76.835 0)
+			(at 223.52 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3945,7 +3945,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 224.155 84.4549 0)
+			(at 227.33 83.8199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3957,7 +3957,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 81.915 0)
+			(at 224.155 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3968,7 +3968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 81.915 0)
+			(at 224.155 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3979,7 +3979,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 220.98 81.915 0)
+			(at 224.155 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
