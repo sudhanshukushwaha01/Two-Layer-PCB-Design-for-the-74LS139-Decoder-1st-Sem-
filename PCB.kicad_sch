@@ -3753,7 +3753,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0dea0d87-f97e-4809-a93c-61f1a8967060")
 		(property "Reference" "D?"
 			(at 167.3225 88.9 0)
