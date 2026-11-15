@@ -5883,14 +5883,6 @@
 		(uuid "10d71d7f-9067-4c17-88c7-23e955fb7d9a")
 	)
 	(segment
-		(start 140.04 79.824365)
-		(end 157.764365 62.1)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "1a0ebd03-ed6d-4301-9093-ce8f8e8f475f")
-	)
-	(segment
 		(start 166.46 57.5)
 		(end 167 57.5)
 		(width 0.2)
