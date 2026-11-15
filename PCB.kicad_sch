@@ -2471,7 +2471,7 @@
 	)
 	(text "Y3"
 		(exclude_from_sim no)
-		(at 212.725 86.36 0)
+		(at 213.36 88.265 0)
 		(effects
 			(font
 				(size 1.27 1.27)
