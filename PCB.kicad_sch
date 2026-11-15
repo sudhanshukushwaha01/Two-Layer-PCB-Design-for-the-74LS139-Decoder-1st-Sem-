@@ -2618,6 +2618,12 @@
 		(uuid "6797d3b4-c91f-4642-ac29-f004140591e4")
 	)
 	(junction
+		(at 210.82 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bac3a91-16ac-4177-a94e-91594fdbe810")
+	)
+	(junction
 		(at 210.82 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2646,6 +2652,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c304d060-68f0-4dc3-aca1-723cf243491a")
+	)
+	(junction
+		(at 210.82 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ddcb5aef-d9e1-435c-b861-73d32767c768")
 	)
 	(wire
 		(pts
@@ -2689,6 +2701,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 114.3) (xy 210.82 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d736d8e-e0ff-4b1f-b7a0-3b723a25be5b")
+	)
+	(wire
+		(pts
 			(xy 82.55 63.5) (xy 121.92 63.5)
 		)
 		(stroke
@@ -2719,7 +2741,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 119.38) (xy 210.82 124.46)
+			(xy 210.82 119.38) (xy 210.82 120.65)
 		)
 		(stroke
 			(width 0)
@@ -2959,6 +2981,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 120.65) (xy 210.82 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f9f26d3-aa28-4b8a-9575-6da76eef5e0f")
+	)
+	(wire
+		(pts
 			(xy 113.03 86.36) (xy 113.03 85.09)
 		)
 		(stroke
@@ -3099,6 +3131,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 120.65) (xy 210.82 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "824cd89f-fa7d-49dc-9ac7-e46400a732c5")
+	)
+	(wire
+		(pts
 			(xy 104.14 121.92) (xy 120.65 121.92)
 		)
 		(stroke
@@ -3169,6 +3211,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 114.3) (xy 210.82 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "947bcde2-00bc-4825-84d7-6096e498a853")
+	)
+	(wire
+		(pts
 			(xy 152.4 119.38) (xy 169.545 119.38)
 		)
 		(stroke
@@ -3219,6 +3271,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 113.03) (xy 222.25 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6109707-85ac-4a2b-9d51-54dea3656caa")
+	)
+	(wire
+		(pts
 			(xy 203.2 88.9) (xy 210.82 88.9)
 		)
 		(stroke
@@ -3259,7 +3321,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 113.665) (xy 210.82 119.38)
+			(xy 210.82 113.665) (xy 210.82 114.3)
 		)
 		(stroke
 			(width 0)
