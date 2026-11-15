@@ -2229,6 +2229,16 @@
 		)
 		(uuid "3067e90a-53c3-4861-901d-b880815092cf")
 	)
+	(text "Decoder-2\nOutputs"
+		(exclude_from_sim no)
+		(at 224.79 98.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "34200bdd-11fa-4391-b57c-6785bf21bd1a")
+	)
 	(text "R1"
 		(exclude_from_sim no)
 		(at 183.515 73.025 0)
@@ -2626,12 +2636,6 @@
 		(uuid "8c3cd9fc-1fdb-43f4-81b9-198b5d2d9d03")
 	)
 	(junction
-		(at 210.82 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8217812-3fb1-49c2-aba7-5be1b1008b58")
-	)
-	(junction
 		(at 120.65 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2787,23 +2791,13 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 101.6) (xy 210.82 104.14)
+			(xy 210.82 95.25) (xy 210.82 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1f24f0b2-7c92-43b8-9166-f20da211fb30")
-	)
-	(wire
-		(pts
-			(xy 210.82 95.25) (xy 210.82 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20bfca5a-4dbc-49ca-a895-4012c241c3c7")
 	)
 	(wire
 		(pts
@@ -3374,16 +3368,6 @@
 			(type default)
 		)
 		(uuid "d0ad3049-1000-4172-8c6f-05445fa71289")
-	)
-	(wire
-		(pts
-			(xy 217.17 102.87) (xy 210.82 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4b25b55-af29-4388-966e-d86adaa60760")
 	)
 	(wire
 		(pts
