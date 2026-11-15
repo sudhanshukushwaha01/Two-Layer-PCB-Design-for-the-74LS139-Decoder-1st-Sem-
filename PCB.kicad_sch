@@ -2231,7 +2231,7 @@
 	)
 	(text "Decoder-2\nOutputs"
 		(exclude_from_sim no)
-		(at 228.6 100.965 0)
+		(at 216.535 102.235 0)
 		(effects
 			(font
 				(size 1.27 1.27)
