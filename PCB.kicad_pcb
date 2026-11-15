@@ -4955,7 +4955,7 @@
 	(footprint "Package_DIP:DIP-16_W7.62mm"
 		(layer "F.Cu")
 		(uuid "dbf7ea8a-3a9b-4e33-9d6a-9e04bcdbcafc")
-		(at 174.04 66.38 -90)
+		(at 171.24 66.5 -90)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U1"
@@ -5168,7 +5168,7 @@
 			)
 		)
 		(point
-			(at 165.15 70.19)
+			(at 162.35 70.31)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "6ade2b41-af1a-4022-a6a9-1e37e27440d4")
@@ -5366,7 +5366,7 @@
 	(footprint "Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "e3cb1113-412f-4d07-95ea-f01e5e58602f")
-		(at 180.5 68 -90)
+		(at 177.5 68.25 -90)
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=3.0*1.6mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 3.0mm width 1.6mm Capacitor")
 		(property "Reference" "C1"
