@@ -5979,14 +5979,6 @@
 		(uuid "54b05b25-f833-45e2-be2e-2155e85db22d")
 	)
 	(segment
-		(start 156.5 72.32)
-		(end 157.88 73.7)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "54b0aada-cb3f-4cbe-b444-3d022745a21e")
-	)
-	(segment
 		(start 164.5 55.92)
 		(end 165.5 55.92)
 		(width 0.2)
