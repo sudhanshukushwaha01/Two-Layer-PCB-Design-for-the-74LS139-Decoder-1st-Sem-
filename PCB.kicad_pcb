@@ -6627,28 +6627,12 @@
 		(uuid "e776e918-e06f-4dec-a64f-3fe66566c4c7")
 	)
 	(segment
-		(start 204 77.19)
-		(end 185.81 59)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(U1B-O0)")
-		(uuid "7fc731ab-9312-4640-81d3-5b6646e561ec")
-	)
-	(segment
 		(start 174.5 59)
 		(end 174.09 58.59)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "Net-(U1B-O0)")
 		(uuid "a5900f18-7930-4a5b-87c9-f8385ea4ca4d")
-	)
-	(segment
-		(start 185.81 59)
-		(end 174.5 59)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(U1B-O0)")
-		(uuid "ce7f5fb1-cfe2-4c90-a22a-baa95555c1b3")
 	)
 	(segment
 		(start 174.09 58.59)
