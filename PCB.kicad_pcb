@@ -6707,14 +6707,6 @@
 		(uuid "0833ffe3-b7ff-42e7-a5c8-905188cf5186")
 	)
 	(segment
-		(start 173.69 57.89)
-		(end 184.89 57.89)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1B-O0)")
-		(uuid "0bebd727-570d-4544-ad1c-ee5c011d8b10")
-	)
-	(segment
 		(start 191.5 64.5)
 		(end 191.5 70.745635)
 		(width 0.2)
