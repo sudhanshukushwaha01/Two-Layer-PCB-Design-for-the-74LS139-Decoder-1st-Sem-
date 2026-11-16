@@ -5744,8 +5744,8 @@
 		)
 	)
 	(gr_rect
-		(start 103 22.5)
-		(end 239.5 145)
+		(start 95.25 -3)
+		(end 231.75 119.5)
 		(stroke
 			(width 0.05)
 			(type default)
