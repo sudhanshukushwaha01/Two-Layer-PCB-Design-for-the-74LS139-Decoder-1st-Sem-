@@ -5743,6 +5743,17 @@
 			)
 		)
 	)
+	(gr_line
+		(start 166.46 57.5)
+		(end 167 57.5)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "af82353c-8f2e-4256-8d51-28717483ee09")
+	)
 	(gr_rect
 		(start 69.5 22.5)
 		(end 254.5 145)
