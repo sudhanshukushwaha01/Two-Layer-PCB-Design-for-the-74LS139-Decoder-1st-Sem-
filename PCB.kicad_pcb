@@ -5743,17 +5743,6 @@
 			)
 		)
 	)
-	(gr_line
-		(start 166.46 57.5)
-		(end 167 57.5)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "af82353c-8f2e-4256-8d51-28717483ee09")
-	)
 	(gr_rect
 		(start 69.5 22.5)
 		(end 254.5 145)
@@ -6324,14 +6313,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "fe19cc85-c493-4b91-b928-7f9d25658304")
-	)
-	(segment
-		(start 167 57.42)
-		(end 167 57.5)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "28d17af6-7685-4317-bb97-42cc1ab32ad4")
 	)
 	(segment
 		(start 157.88 55.92)
