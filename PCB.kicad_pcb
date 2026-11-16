@@ -6339,22 +6339,6 @@
 		(uuid "ce317f96-99fd-425a-be8e-4b56066f5dd6")
 	)
 	(segment
-		(start 204 84.81)
-		(end 210.19 84.81)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D5-K)")
-		(uuid "79b83049-0959-4a7f-8c09-5077ee467e0a")
-	)
-	(segment
-		(start 210.19 84.81)
-		(end 219.2 75.8)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D5-K)")
-		(uuid "8b606ad9-2d51-4f8a-9fce-b3e417e63438")
-	)
-	(segment
 		(start 160.225 84.725)
 		(end 157.5 82)
 		(width 0.2)
