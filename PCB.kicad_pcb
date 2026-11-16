@@ -6619,14 +6619,6 @@
 		(uuid "fa1d323f-6f87-4e26-ad47-80cc975ca450")
 	)
 	(segment
-		(start 159 67.5)
-		(end 157.88 68.62)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1A-O2)")
-		(uuid "c5664df5-590a-4afc-b98e-42e4b3ed436e")
-	)
-	(segment
 		(start 165.66 71)
 		(end 165.5 71.16)
 		(width 0.2)
