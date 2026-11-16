@@ -6706,13 +6706,5 @@
 		(net "Net-(U1B-O2)")
 		(uuid "4924e18d-6ee2-443a-b208-4d757b92e150")
 	)
-	(segment
-		(start 185.69 71)
-		(end 165.66 71)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1B-O2)")
-		(uuid "e067cab6-9787-4f16-b533-d082babeccc5")
-	)
 	(embedded_fonts no)
 )
