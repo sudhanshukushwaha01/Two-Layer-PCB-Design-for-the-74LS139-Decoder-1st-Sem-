@@ -5744,7 +5744,7 @@
 		)
 	)
 	(gr_rect
-		(start 95.25 -3)
+		(start 95.25 16)
 		(end 231.75 119.5)
 		(stroke
 			(width 0.05)
