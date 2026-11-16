@@ -6603,14 +6603,6 @@
 		(uuid "0414fd30-daac-4e99-9c77-abd0bde48a72")
 	)
 	(segment
-		(start 155.81 105)
-		(end 170 90.81)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D4-K)")
-		(uuid "ac62249d-703c-4b04-a094-c03815a344da")
-	)
-	(segment
 		(start 167.4 64.18)
 		(end 165.5 66.08)
 		(width 0.2)
