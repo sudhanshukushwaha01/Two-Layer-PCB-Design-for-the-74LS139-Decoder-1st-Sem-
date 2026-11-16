@@ -6587,14 +6587,6 @@
 		(uuid "4170daa8-16dd-4216-9c6a-6bb1b4ee92b8")
 	)
 	(segment
-		(start 154.65 48.61)
-		(end 153.5 47.46)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(J1-Pin_2)")
-		(uuid "ed68bf25-a8c3-44d4-aace-f87d4c108328")
-	)
-	(segment
 		(start 155.81 105)
 		(end 170 90.81)
 		(width 0.2)
