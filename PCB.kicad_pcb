@@ -120,7 +120,7 @@
 		(at 153.69 78.88 -90)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
-		(property "Reference" "R7"
+		(property "Reference" "R3"
 			(at 3.81 -2.37 90)
 			(layer "F.SilkS")
 			(uuid "095b8b00-d5be-461e-b23b-069606902ef9")
@@ -868,7 +868,7 @@
 		(at 194.5 79.88 -90)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
-		(property "Reference" "R3"
+		(property "Reference" "R8"
 			(at 3.81 -2.37 90)
 			(layer "F.SilkS")
 			(uuid "a2afd97f-0cd4-47c7-8cf7-7eef920c8fc1")
@@ -2114,7 +2114,7 @@
 		(at 195.81 64.5 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
-		(property "Reference" "R4"
+		(property "Reference" "R6"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
 			(uuid "03ac4ae1-daa6-4f05-aff0-35220805dba6")
@@ -3689,7 +3689,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(U1B-O0)")
+			(net "Net-(U1A-O3)")
 			(pintype "passive")
 			(uuid "91e15ebb-fc02-4021-b18e-e7f0f72d9f51")
 		)
@@ -3699,7 +3699,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D5-K)")
+			(net "Net-(D1-K)")
 			(pintype "passive")
 			(uuid "a27554c5-9e99-452d-b6e8-0aa0240328bf")
 		)
@@ -4485,7 +4485,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(U1A-O3)")
+			(net "Net-(U1B-O0)")
 			(pintype "passive")
 			(uuid "9bc73cc9-5280-48c3-8379-ced58c4cb70d")
 		)
@@ -4495,7 +4495,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D1-K)")
+			(net "Net-(D5-K)")
 			(pintype "passive")
 			(uuid "285d8ad8-4d9d-456a-b112-71154bb9b58c")
 		)
@@ -4518,7 +4518,7 @@
 		(at 148.19 105)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
-		(property "Reference" "R8"
+		(property "Reference" "R4"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
 			(uuid "7901d7f1-b439-47e2-9705-631be3997cea")
@@ -4738,7 +4738,7 @@
 		(at 149.88 95.5)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
-		(property "Reference" "R6"
+		(property "Reference" "R2"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
 			(uuid "1a552762-4e70-470f-b7ff-a291997e5196")
@@ -5015,7 +5015,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP?16*")
-		(path "/8173739d-2830-41e4-a0a5-b697799fbaad")
+		(path "/5f0a8c7d-3c06-4ae2-a358-fe9b73d8b3e0")
 		(sheetname "/")
 		(sheetfile "PCB.kicad_sch")
 		(units
@@ -5529,7 +5529,7 @@
 		(at 185.69 71)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
-		(property "Reference" "R2"
+		(property "Reference" "R7"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
 			(uuid "47e72b8f-0894-47a7-adf3-1cc7922b18d9")
