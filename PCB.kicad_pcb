@@ -2797,7 +2797,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "8480e7b0-9298-4ffd-a509-dac975d22c76")
-		(at 163.5 48.54 180)
+		(at 170 50.04 180)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J1"
@@ -6249,14 +6249,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "e2ab3ac9-6ef9-46ef-8ee5-3c4ed5eaa335")
-	)
-	(segment
-		(start 163.5 43.46)
-		(end 165.46 41.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "e8562e71-2938-46b1-9be2-bf5fffe60593")
 	)
 	(segment
 		(start 167 57.5)
