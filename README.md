@@ -175,7 +175,7 @@ All **23 components** are through-hole parts extracted verbatim from [`documenta
 <div align="center">
   <img src="documentation/images/schematic.png" alt="KiCad Schematic Capture of 74LS139 Dual 2-to-4 Decoder PCB" width="900">
   <br>
-  <sub><b>Figure 1:</b> Full A4 schematic exported read-only from <code>hardware/kicad/PCB.kicad_sch</code> using KiCad 10.0.8. Note the `#PWR04` (`GND`) symbol at the bottom-right bus and schematic text labels reviewed in Section 14.</sub>
+  <sub><b>Figure 1:</b> Full A4 schematic exported read-only from <code>hardware/kicad/PCB.kicad_sch</code> using KiCad 10.0.8. Note the <code>#PWR04</code> (<code>GND</code>) symbol at the bottom-right bus and schematic text labels reviewed in Section 14.</sub>
 </div>
 
 ---
