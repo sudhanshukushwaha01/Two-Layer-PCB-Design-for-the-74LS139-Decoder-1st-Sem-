@@ -1,3 +1,33 @@
-# KiCad local history exclusions. Edit to add your own rules.
-fp-info-cache
+# Operating System files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+__MACOSX/
+
+# KiCad Local History, Backups & Legacy Clutter
+/.history/
 *-backups/
+/_restore_backup_*/
+/Gerber/
+
+# KiCad Lock, Temporary & Local UI State Files
+*.lck
+~*.lck
+*.kicad_prl
+fp-info-cache
+*-bak
+*.bak
+*.bck
+*.000
+*.tmp
+*.swp
+*~
+
+# KiCad Simulation / Temporary Export Artifacts
+*.raw
+*.log
+*.net
+*.xml
